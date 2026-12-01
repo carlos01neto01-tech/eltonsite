@@ -1,1758 +1,2144 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Autoconhecimento aplicado à vida real, ao desenvolvimento profissional e às relações de equipe com Elton Tarnhovi."
-    />
-    <meta name="theme-color" content="#10234a" />
-    <title>Elton Tarnhovi | Autoconhecimento e desenvolvimento</title>
-    <script>
-      try {
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Autoconhecimento aplicado à vida real, ao desenvolvimento profissional e às relações de equipe com Elton Tarnhovi." />
+  <meta name="theme-color" content="#10234a" />
+  <title>Elton Tarnhovi | Autoconhecimento e desenvolvimento</title>
+
+  <script>
+    try {
+      if (!location.hash.startsWith("#artigo/")) {
         document.documentElement.classList.add("has-splash");
-      } catch (error) {}
-    </script>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montaga&family=Mona+Sans:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-    <style>
-      :root {
-        color-scheme: light;
-        --navy: #10234a;
-        --navy-deep: #071632;
-        --blue: #5878c3;
-        --blue-soft: #9db0e6;
-        --orange: #f4470b;
-        --orange-dark: #c93606;
-        --ink: #192746;
-        --muted: #536079;
-        --paper: #fff;
-        --mist: #f2f3f5;
-        --serif: "Montaga", Georgia, serif;
-        --sans: "Mona Sans", Arial, sans-serif;
-        --page-width: 1240px;
       }
+    } catch (error) {}
+  </script>
 
-      *,
-      *::before,
-      *::after {
-        box-sizing: border-box;
-      }
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montaga&family=Mona+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
-      html {
-        scroll-behavior: smooth;
-      }
+  <style>
+    :root {
+      color-scheme: light;
+      --navy: #10234a;
+      --navy-deep: #071632;
+      --blue: #5878c3;
+      --blue-soft: #9db0e6;
+      --orange: #f4470b;
+      --orange-dark: #c93606;
+      --ink: #192746;
+      --muted: #536079;
+      --paper: #fff;
+      --mist: #f2f3f5;
+      --serif: "Montaga", Georgia, serif;
+      --sans: "Mona Sans", Arial, sans-serif;
+      --page-width: 1240px;
+    }
 
-      body {
-        margin: 0;
-        background: var(--paper);
-        color: var(--ink);
-        font-family: var(--sans);
-        -webkit-font-smoothing: antialiased;
-        text-rendering: optimizeLegibility;
-      }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
 
-      img {
-        display: block;
-        max-width: 100%;
-      }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
 
-      a {
-        color: inherit;
-      }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
+    [hidden] { display: none !important; }
 
-      .serif,
-      h1,
-      h2,
-      h3 {
-        font-family: var(--serif);
-        font-weight: 400;
-      }
+    .serif, h1, h2, h3 {
+      font-family: var(--serif);
+      font-weight: 400;
+    }
 
-      h1,
-      h2,
-      h3,
-      p {
-        margin-top: 0;
-      }
+    h1, h2, h3, p { margin-top: 0; }
 
-      .section-shell {
-        width: min(calc(100% - 56px), var(--page-width));
-        margin-inline: auto;
-      }
+    .section-shell {
+      width: min(calc(100% - 56px), var(--page-width));
+      margin-inline: auto;
+    }
 
-      .eyebrow {
-        display: block;
-        margin-bottom: 11px;
-        color: var(--orange);
-        font-size: 12px;
-        font-weight: 600;
-        letter-spacing: 0.34em;
-        line-height: 1.4;
-        text-transform: uppercase;
-      }
+    .eyebrow {
+      display: block;
+      margin-bottom: 11px;
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .34em;
+      line-height: 1.4;
+      text-transform: uppercase;
+    }
 
-      .button {
-        display: inline-flex;
-        min-height: 54px;
-        align-items: center;
-        justify-content: center;
-        padding: 14px 28px;
-        border: 1px solid transparent;
-        border-radius: 999px;
-        background: linear-gradient(110deg, #ff4a05, #c93405);
-        box-shadow: 0 5px 16px rgb(255 68 13 / 45%);
-        color: #fff;
-        font-family: var(--serif);
-        font-size: 19px;
-        line-height: 1.15;
-        text-align: center;
-        text-decoration: none;
-        transition: transform 180ms ease, box-shadow 180ms ease;
-      }
+    .button {
+      display: inline-flex;
+      min-height: 54px;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 28px;
+      border: 1px solid transparent;
+      border-radius: 999px;
+      background: linear-gradient(110deg, #ff4a05, #c93405);
+      box-shadow: 0 5px 16px rgb(255 68 13 / 45%);
+      color: #fff;
+      font-family: var(--serif);
+      font-size: 19px;
+      line-height: 1.15;
+      text-align: center;
+      text-decoration: none;
+      transition: transform 180ms ease, box-shadow 180ms ease;
+    }
 
-      .button:hover {
-        transform: translateY(-2px);
-        box-shadow: 0 8px 22px rgb(255 68 13 / 50%);
-      }
+    .button:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgb(255 68 13 / 50%);
+    }
 
-      .button:focus-visible,
-      a:focus-visible,
-      summary:focus-visible {
-        outline: 3px solid #f9a17e;
-        outline-offset: 4px;
-      }
+    .button:focus-visible, a:focus-visible, summary:focus-visible {
+      outline: 3px solid #f9a17e;
+      outline-offset: 4px;
+    }
 
-      .button--blue {
-        background: linear-gradient(110deg, #14264d, #6a85ca);
-        box-shadow: 0 5px 16px rgb(33 58 112 / 42%);
-      }
+    .button--blue {
+      background: linear-gradient(110deg, #14264d, #6a85ca);
+      box-shadow: 0 5px 16px rgb(33 58 112 / 42%);
+    }
 
+    .hero {
+      position: relative;
+      min-height: 700px;
+      height: clamp(700px, 63vw, 870px);
+      overflow: hidden;
+      background: var(--navy-deep);
+      color: #fff;
+      isolation: isolate;
+    }
+
+    html.has-splash, html.has-splash body { overflow: hidden; }
+    .splash-screen { display: none; }
+
+    html.has-splash .splash-screen {
+      position: fixed;
+      z-index: 9999;
+      inset: 0;
+      display: grid;
+      overflow: hidden;
+      place-items: center;
+      background: var(--navy-deep);
+      pointer-events: auto;
+      transform: translateY(0);
+      will-change: transform, background-color;
+    }
+
+    .splash-screen__logo {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: min(70vw, 460px);
+      max-height: min(38vh, 220px);
+      object-fit: contain;
+      opacity: 0;
+      transform: translate(-50%, -50%) scale(.68);
+      transform-origin: center;
+      will-change: opacity, transform;
+    }
+
+    .site-logo {
+      position: relative;
+      z-index: 2;
+      display: block;
+      width: clamp(140px, 17vw, 210px);
+      max-height: 100px;
+      margin: 0 0 clamp(20px, 2.6vw, 34px);
+      line-height: 0;
+    }
+
+    html.has-splash .site-logo {
+      visibility: hidden;
+      opacity: 0;
+    }
+
+    .site-logo.is-entering {
+      visibility: visible;
+      animation: logo-enter-left 900ms cubic-bezier(.2, .75, .25, 1) both;
+    }
+
+    @keyframes logo-enter-left {
+      from { opacity: 0; transform: translateX(-64px); }
+      to { opacity: 1; transform: translateX(0); }
+    }
+
+    .site-logo img {
+      width: 100%;
+      max-height: 100px;
+      object-fit: contain;
+      object-position: left center;
+    }
+
+    .hero__image, .hero__image img {
+      position: absolute;
+      z-index: -2;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .hero__image img {
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .hero::after {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background: linear-gradient(90deg, rgb(5 18 44 / 16%), transparent 68%);
+      content: "";
+      pointer-events: none;
+    }
+
+    .hero__content {
+      position: absolute;
+      top: clamp(42px, 9vh, 86px);
+      left: max(5.4%, calc((100% - var(--page-width)) / 2));
+      width: min(47%, 620px);
+    }
+
+    .hero h1 {
+      max-width: 620px;
+      margin-bottom: 15px;
+      font-size: clamp(44px, 4.2vw, 60px);
+      line-height: .99;
+      letter-spacing: -.025em;
+    }
+
+    .hero__lead {
+      max-width: 530px;
+      margin-bottom: 26px;
+      color: rgb(255 255 255 / 89%);
+      font-size: clamp(16px, 1.25vw, 18px);
+      line-height: 1.55;
+    }
+
+    .hero__actions {
+      display: flex;
+      width: min(100%, 540px);
+      flex-direction: column;
+      align-items: stretch;
+      gap: 12px;
+    }
+
+    .hero__actions .button { width: 100%; }
+    .hero__actions .button--blue { border-color: rgb(255 255 255 / 16%); }
+
+    .keyword-carousel {
+      overflow: hidden;
+      background: var(--navy);
+      color: #fff;
+    }
+
+    .keyword-carousel__viewport { overflow: hidden; }
+
+    .keyword-carousel__track {
+      display: flex;
+      width: max-content;
+      animation: keyword-loop 42s linear infinite;
+      will-change: transform;
+    }
+
+    .keyword-carousel__group {
+      display: flex;
+      flex: 0 0 auto;
+      align-items: center;
+      gap: clamp(24px, 3vw, 44px);
+      margin: 0;
+      padding: 19px 22px;
+      list-style: none;
+    }
+
+    .keyword-carousel__item {
+      display: inline-flex;
+      align-items: center;
+      gap: clamp(24px, 3vw, 44px);
+      color: #fff;
+      font-family: var(--serif);
+      font-size: clamp(18px, 1.8vw, 24px);
+      line-height: 1.1;
+      white-space: nowrap;
+    }
+
+    .keyword-carousel__item::after {
+      width: 10px;
+      height: 10px;
+      flex: 0 0 10px;
+      border-radius: 50%;
+      background: var(--orange);
+      box-shadow: 0 0 10px rgb(244 71 11 / 52%);
+      content: "";
+    }
+
+    .keyword-carousel:hover .keyword-carousel__track { animation-play-state: paused; }
+
+    @keyframes keyword-loop {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    .intro { padding: 54px 0 30px; }
+
+    .intro__layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.02fr) minmax(0, .98fr);
+      grid-template-areas: "copy gallery";
+      align-items: start;
+      gap: clamp(38px, 4vw, 58px);
+    }
+
+    .intro__copy { grid-area: copy; padding-top: 7px; }
+
+    .intro__copy h2 {
+      max-width: 540px;
+      margin-bottom: 14px;
+      color: var(--navy);
+      font-size: clamp(38px, 4.1vw, 58px);
+      line-height: .99;
+    }
+
+    .intro__copy h2 span { display: block; color: var(--orange); }
+
+    .intro__copy p {
+      max-width: 565px;
+      margin-bottom: 11px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .intro__copy p:last-child { margin-bottom: 0; }
+
+    .photo-collage {
+      display: grid;
+      grid-area: gallery;
+      aspect-ratio: 1.08;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: minmax(0, 1.15fr) minmax(0, .9fr);
+      gap: 9px;
+    }
+
+    .photo-collage img {
+      width: 100%;
+      height: 100%;
+      min-height: 0;
+      border: 2px solid var(--orange);
+      border-radius: 14px;
+      object-fit: cover;
+    }
+
+    .photo-collage img:first-child {
+      grid-column: 1 / -1;
+      object-position: center 43%;
+    }
+
+    .photo-collage img:nth-child(2) { object-position: 36% center; }
+    .photo-collage img:nth-child(3) { object-position: 49% center; }
+
+    .offers { padding: 27px 0 70px; }
+
+    .offers__grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: clamp(32px, 5vw, 76px);
+    }
+
+    .offer__eyebrow {
+      display: block;
+      margin-bottom: 8px;
+      color: var(--orange);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .33em;
+      text-transform: uppercase;
+    }
+
+    .offer { display: flex; flex-direction: column; }
+    .offer--teams .offer__eyebrow { color: #6681c8; }
+
+    .offer h2 {
+      max-width: 550px;
+      min-height: 4.05em;
+      margin-bottom: 14px;
+      color: var(--navy);
+      font-size: clamp(36px, 3.35vw, 46px);
+      line-height: .99;
+    }
+
+    .offer__description {
+      min-height: 100px;
+      margin-bottom: 18px;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .check-list {
+      display: grid;
+      grid-auto-rows: 1fr;
+      gap: 8px;
+      margin: 0 0 24px;
+      padding: 0;
+      list-style: none;
+    }
+
+    .check-list li {
+      display: flex;
+      min-height: 46px;
+      align-items: center;
+      gap: 13px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      background: #dedfe1;
+      color: #48546a;
+      font-size: 15px;
+      line-height: 1.35;
+    }
+
+    .check-list li::before {
+      width: 12px;
+      height: 12px;
+      flex: 0 0 12px;
+      border-radius: 50%;
+      background: var(--orange);
+      box-shadow: 0 0 9px rgb(244 71 11 / 42%);
+      content: "";
+    }
+
+    .offer--teams .check-list li::before {
+      background: var(--navy);
+      box-shadow: 0 0 8px rgb(16 35 74 / 28%);
+    }
+
+    .offer__button {
+      width: 100%;
+      min-height: 58px;
+      padding-inline: 16px;
+      font-size: 17px;
+      margin-top: auto;
+    }
+
+    .process { padding: 25px 0 80px; }
+
+    .process__title {
+      max-width: 650px;
+      margin: 0 auto 42px;
+      color: #151515;
+      font-size: clamp(40px, 4.35vw, 58px);
+      line-height: 1.02;
+      text-align: center;
+    }
+
+    .steps { display: grid; gap: 14px; }
+
+    .step {
+      display: grid;
+      min-height: 132px;
+      grid-template-columns: 126px 1fr;
+      align-items: center;
+      padding: 16px 26px;
+      border: 2px solid #758bc8;
+      border-radius: 28px;
+      background: #dedfe1;
+    }
+
+    .step__number {
+      display: grid;
+      width: 98px;
+      height: 98px;
+      place-items: center;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ff4d08, #c93606);
+      box-shadow: 0 5px 12px rgb(198 53 5 / 20%);
+      color: #fff;
+      font-family: var(--serif);
+      font-size: 51px;
+      line-height: 1;
+    }
+
+    .step h3 {
+      margin: 0 0 5px;
+      color: #111;
+      font-size: clamp(30px, 3vw, 42px);
+      line-height: 1.02;
+    }
+
+    .step p {
+      max-width: 790px;
+      margin: 0;
+      color: #303746;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .about {
+      position: relative;
+      min-height: 680px;
+      height: clamp(680px, 59vw, 780px);
+      overflow: hidden;
+      background: var(--navy);
+      color: #fff;
+      isolation: isolate;
+    }
+
+    .about__image, .about__image img {
+      position: absolute;
+      z-index: -2;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .about__image img {
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .about::after {
+      position: absolute;
+      z-index: -1;
+      inset: 0;
+      background: linear-gradient(90deg, rgb(13 31 68 / 20%), transparent 72%);
+      content: "";
+    }
+
+    .about__copy {
+      position: absolute;
+      top: 50%;
+      left: max(7%, calc((100% - var(--page-width)) / 2));
+      width: min(37%, 470px);
+      transform: translateY(-50%);
+    }
+
+    .about h2 {
+      margin-bottom: 16px;
+      font-size: clamp(48px, 5vw, 68px);
+      line-height: .98;
+    }
+
+    .about p {
+      margin-bottom: 12px;
+      color: rgb(255 255 255 / 90%);
+      font-size: 16px;
+      line-height: 1.55;
+    }
+
+    .about__button {
+      width: min(100%, 500px);
+      margin-top: 17px;
+      min-height: 58px;
+      font-size: 18px;
+    }
+
+    .blog { padding: 78px 0 84px; }
+
+    .blog__heading {
+      max-width: 840px;
+      margin: 0 auto 44px;
+      text-align: center;
+    }
+
+    .blog__heading .eyebrow { margin-bottom: 14px; }
+
+    .blog__heading h2 {
+      margin-bottom: 0;
+      color: var(--navy);
+      font-size: clamp(38px, 3.8vw, 52px);
+      line-height: 1.02;
+    }
+
+    .blog__grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      align-items: start;
+      gap: 22px;
+    }
+
+    .article-card {
+      overflow: hidden;
+      border: 2px solid var(--orange);
+      border-radius: 29px;
+      background: linear-gradient(155deg, #f0f0f0, #d7d8da);
+      box-shadow: 0 5px 13px rgb(242 70 15 / 20%);
+    }
+
+    .article-card__summary {
+      display: flex;
+      min-height: 360px;
+      flex-direction: column;
+      align-items: flex-start;
+      padding: 28px 25px 23px;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .article-card__summary h3 {
+      min-height: 3.25em;
+      margin-bottom: 16px;
+      color: #202020;
+      font-size: clamp(24px, 2.3vw, 31px);
+      line-height: 1.08;
+    }
+
+    .article-card__summary p {
+      min-height: 5em;
+      margin-bottom: 23px;
+      color: #4e5767;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .article-card__button {
+      min-height: 42px;
+      margin-top: auto;
+      padding: 10px 20px;
+      font-size: 15px;
+    }
+
+    .contact {
+      position: relative;
+      min-height: 680px;
+      overflow: hidden;
+      background: var(--navy-deep);
+      color: #fff;
+      isolation: isolate;
+    }
+
+    .contact__image, .contact__image img {
+      position: absolute;
+      z-index: -2;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    .contact__image img {
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .contact__copy {
+      position: absolute;
+      top: 50%;
+      left: max(5.5%, calc((100% - var(--page-width)) / 2));
+      width: min(40%, 500px);
+      transform: translateY(-50%);
+    }
+
+    .contact h2 {
+      margin-bottom: 18px;
+      font-size: clamp(40px, 3.8vw, 52px);
+      line-height: .98;
+    }
+
+    .contact p {
+      margin-bottom: 21px;
+      color: rgb(255 255 255 / 88%);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .contact__actions {
+      display: grid;
+      justify-items: start;
+      gap: 12px;
+    }
+
+    .contact__actions .button {
+      width: min(100%, 380px);
+      min-height: 54px;
+      font-size: 18px;
+    }
+
+    .faq {
+      padding: 80px 0 84px;
+      background: #fff;
+    }
+
+    .faq__heading {
+      max-width: 760px;
+      margin: 0 auto 36px;
+      text-align: center;
+    }
+
+    .faq__heading h2 {
+      margin-bottom: 11px;
+      color: var(--navy);
+      font-size: clamp(42px, 4.5vw, 60px);
+      line-height: 1;
+    }
+
+    .faq__heading p {
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.5;
+    }
+
+    .faq__list {
+      display: grid;
+      max-width: 1000px;
+      gap: 13px;
+      margin-inline: auto;
+    }
+
+    .faq-item {
+      overflow: hidden;
+      padding: 2px;
+      border-radius: 18px;
+      background: linear-gradient(105deg, #122654 0%, #8ea9ee 48%, #476bc4 100%);
+    }
+
+    .faq-item summary {
+      display: flex;
+      min-height: 72px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 18px 24px;
+      color: var(--navy);
+      cursor: pointer;
+      font-family: var(--serif);
+      font-size: clamp(21px, 2.1vw, 28px);
+      line-height: 1.12;
+      list-style: none;
+      background: #fff;
+      border-radius: 16px;
+    }
+
+    .faq-item summary::-webkit-details-marker { display: none; }
+
+    .faq-item__arrow {
+      position: relative;
+      display: grid;
+      width: 38px;
+      height: 38px;
+      flex: 0 0 38px;
+      place-items: center;
+      border-radius: 50%;
+      background: rgb(244 71 11 / 10%);
+      transition: transform 180ms ease, background 180ms ease;
+    }
+
+    .faq-item__arrow::before {
+      width: 11px;
+      height: 11px;
+      margin-top: -5px;
+      border-right: 3px solid var(--orange);
+      border-bottom: 3px solid var(--orange);
+      content: "";
+      transform: rotate(45deg);
+    }
+
+    .faq-item[open] .faq-item__arrow {
+      background: var(--orange);
+      transform: rotate(180deg);
+    }
+
+    .faq-item[open] .faq-item__arrow::before { border-color: #fff; }
+    .faq-item[open] summary { border-radius: 16px 16px 0 0; }
+
+    .faq-item__answer {
+      max-width: 870px;
+      margin: 0;
+      padding: 0 80px 22px 24px;
+      color: #566176;
+      font-size: 16px;
+      line-height: 1.6;
+      background: #fff;
+      border-radius: 0 0 16px 16px;
+    }
+
+    .footer {
+      padding: 42px 0 37px;
+      background: linear-gradient(110deg, #f5470b, #d83e04);
+      color: #fff;
+    }
+
+    .footer__inner {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .footer__brand {
+      max-width: 380px;
+      margin: 0;
+      font-size: 17px;
+      line-height: 1.3;
+    }
+
+    .footer__brand strong { display: block; font-weight: 500; }
+
+    .footer__links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+      gap: 8px 14px;
+      margin: 3px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .footer__links a {
+      color: rgb(255 255 255 / 94%);
+      font-family: var(--serif);
+      font-size: 15px;
+      text-decoration: none;
+    }
+
+    .footer__links a:hover {
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* Páginas internas dos artigos, no próprio HTML. */
+
+    .reading-header {
+      background: var(--navy-deep);
+      color: #fff;
+    }
+
+    .reading-header__inner {
+      display: flex;
+      min-height: 112px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding-block: 22px;
+    }
+
+    .reading-logo {
+      display: block;
+      flex: 0 1 180px;
+    }
+
+    .reading-logo img {
+      width: 180px;
+      max-height: 72px;
+      object-fit: contain;
+      object-position: left center;
+    }
+
+    .reading-header__back {
+      flex-shrink: 0;
+      font-size: 16px;
+      text-underline-offset: 5px;
+    }
+
+    .post {
+      width: min(calc(100% - 56px), 800px);
+      margin-inline: auto;
+      padding: 64px 0 72px;
+      overflow-wrap: anywhere;
+    }
+
+    .post__breadcrumb {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 32px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .post__breadcrumb a { text-underline-offset: 4px; }
+
+    .post__header {
+      padding-bottom: 32px;
+      border-bottom: 1px solid #dce1e9;
+    }
+
+    .post__header .eyebrow {
+      font-size: 14px;
+      letter-spacing: .16em;
+    }
+
+    .post h1 {
+      margin-bottom: 20px;
+      color: var(--navy);
+      font-size: clamp(36px, 4.5vw, 58px);
+      line-height: 1.08;
+      letter-spacing: -.025em;
+    }
+
+    .post h1:focus { outline: none; }
+
+    .post__description {
+      margin-bottom: 20px;
+      color: var(--muted);
+      font-size: 20px;
+      line-height: 1.6;
+    }
+
+    .post__meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.6;
+    }
+
+    .post__body {
+      padding-top: 32px;
+      color: #39465d;
+      font-size: 18px;
+      line-height: 1.85;
+    }
+
+    .post__body p { margin-bottom: 22px; }
+
+    .post__body h2 {
+      margin: 38px 0 16px;
+      color: var(--navy);
+      font-size: clamp(28px, 3vw, 36px);
+      line-height: 1.2;
+    }
+
+    .post__cta {
+      margin-top: 40px;
+      padding: 32px;
+      border-left: 4px solid var(--orange);
+      border-radius: 0 16px 16px 0;
+      background: var(--mist);
+    }
+
+    .post__cta h2 {
+      margin-bottom: 12px;
+      color: var(--navy);
+      font-size: 30px;
+      line-height: 1.2;
+    }
+
+    .post__cta p {
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    .post__cta .button {
+      max-width: 100%;
+      font-size: 17px;
+    }
+
+    .post__related { margin-top: 48px; }
+
+    .post__related h2 {
+      color: var(--navy);
+      font-size: 32px;
+    }
+
+    .post__related-links {
+      display: grid;
+      gap: 14px;
+    }
+
+    .post__related-links a {
+      display: block;
+      padding: 20px;
+      border: 1px solid #dce1e9;
+      border-radius: 14px;
+      color: var(--navy);
+      font-family: var(--serif);
+      font-size: 23px;
+      line-height: 1.35;
+      text-decoration: none;
+    }
+
+    .post__related-links a:hover { border-color: var(--orange); }
+
+    .post__back {
+      display: inline-block;
+      margin-top: 32px;
+      color: var(--navy);
+      font-size: 16px;
+      text-underline-offset: 5px;
+    }
+
+    @media (min-width: 761px) and (max-width: 1024px) {
       .hero {
-        position: relative;
-        min-height: 700px;
-        height: clamp(700px, 63vw, 870px);
-        overflow: hidden;
-        background: var(--navy-deep);
-        color: #fff;
-        isolation: isolate;
-      }
-
-      html.has-splash,
-      html.has-splash body {
-        overflow: hidden;
-      }
-
-      .splash-screen {
-        display: none;
-      }
-
-      html.has-splash .splash-screen {
-        position: fixed;
-        z-index: 9999;
-        inset: 0;
-        display: grid;
-        overflow: hidden;
-        place-items: center;
-        background: var(--navy-deep);
-        pointer-events: auto;
-        transform: translateY(0);
-        will-change: transform, background-color;
-      }
-
-      .splash-screen__logo {
-        position: absolute;
-        top: 50%;
-        left: 50%;
-        width: min(70vw, 460px);
-        max-height: min(38vh, 220px);
-        object-fit: contain;
-        opacity: 0;
-        transform: translate(-50%, -50%) scale(0.68);
-        transform-origin: center;
-        will-change: opacity, transform;
-      }
-
-      .site-logo {
-        position: relative;
-        z-index: 2;
-        display: block;
-        width: clamp(140px, 17vw, 210px);
-        max-height: 100px;
-        margin: 0 0 clamp(20px, 2.6vw, 34px);
-        line-height: 0;
-      }
-
-      html.has-splash .site-logo {
-        visibility: hidden;
-        opacity: 0;
-      }
-
-      .site-logo.is-entering {
-        visibility: visible;
-        animation: logo-enter-left 900ms cubic-bezier(0.2, 0.75, 0.25, 1) both;
-      }
-
-      @keyframes logo-enter-left {
-        from {
-          opacity: 0;
-          transform: translateX(-64px);
-        }
-        to {
-          opacity: 1;
-          transform: translateX(0);
-        }
-      }
-
-      .site-logo img {
-        width: 100%;
-        max-height: 100px;
-        object-fit: contain;
-        object-position: left center;
-      }
-
-      .hero__image,
-      .hero__image img {
-        position: absolute;
-        z-index: -2;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-      }
-
-      .hero__image img {
-        object-fit: cover;
-        object-position: center top;
-      }
-
-      .hero::after {
-        position: absolute;
-        z-index: -1;
-        inset: 0;
-        background: linear-gradient(90deg, rgb(5 18 44 / 16%), transparent 68%);
-        content: "";
-        pointer-events: none;
+        min-height: 840px;
+        height: 840px;
       }
 
       .hero__content {
+        top: 44px;
+        left: 4%;
+        width: 48%;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .section-shell {
+        width: min(calc(100% - 38px), 560px);
+      }
+
+      /* A imagem mantém sua proporção e o conteúdo pode crescer. */
+      .hero {
+        --hero-image-height: max(680px, min(220vw, 900px));
+        min-height: var(--hero-image-height);
+        height: auto;
+      }
+
+      .hero__image {
+        bottom: auto;
+        height: var(--hero-image-height);
+      }
+
+      .hero__image img {
+        object-position: center 24%;
+      }
+
+      /* Logo independente do texto, alinhada no topo no mobile. */
+      .site-logo {
         position: absolute;
-        top: clamp(42px, 9vh, 86px);
-        left: max(5.4%, calc((100% - var(--page-width)) / 2));
-        width: min(47%, 620px);
+        top: max(24px, env(safe-area-inset-top, 0px));
+        left: max(22px, calc((100% - 520px) / 2));
+        width: clamp(132px, 40vw, 175px);
+        max-height: 70px;
+        margin: 0;
+      }
+
+      .site-logo img { max-height: 70px; }
+
+      .hero::after {
+        bottom: auto;
+        height: var(--hero-image-height);
+        background: linear-gradient(
+          180deg,
+          transparent 35%,
+          rgb(7 20 46 / 30%) 56%,
+          #071632 100%
+        );
+      }
+
+      /* Texto mais abaixo, na região de transição do degradê. */
+      .hero__content {
+        position: static;
+        width: min(100%, 564px);
+        max-width: none;
+        margin-inline: auto;
+        padding: clamp(400px, 112vw, 600px) 22px 34px;
       }
 
       .hero h1 {
-        max-width: 620px;
-        margin-bottom: 15px;
-        font-size: clamp(44px, 4.2vw, 60px);
-        line-height: 0.99;
-        letter-spacing: -0.025em;
+        max-width: 440px;
+        margin-bottom: 12px;
+        font-size: clamp(41px, 10.2vw, 54px);
+        line-height: .98;
       }
 
       .hero__lead {
-        max-width: 530px;
-        margin-bottom: 26px;
-        color: rgb(255 255 255 / 89%);
-        font-size: clamp(16px, 1.25vw, 18px);
-        line-height: 1.55;
+        max-width: 470px;
+        margin-bottom: 18px;
+        font-size: 16px;
+        line-height: 1.5;
       }
 
       .hero__actions {
-        display: flex;
-        width: min(100%, 540px);
-        flex-direction: column;
+        gap: 9px;
         align-items: stretch;
-        gap: 12px;
       }
 
       .hero__actions .button {
         width: 100%;
+        min-width: 0;
+        min-height: 50px;
+        padding: 11px 16px;
+        font-size: 16px;
       }
 
-      .hero__actions .button--blue {
-        border-color: rgb(255 255 255 / 16%);
-      }
-
-      .keyword-carousel {
-        overflow: hidden;
-        background: var(--navy);
-        color: #fff;
-      }
-
-      .keyword-carousel__viewport {
-        overflow: hidden;
-      }
-
-      .keyword-carousel__track {
-        display: flex;
-        width: max-content;
-        animation: keyword-loop 42s linear infinite;
-        will-change: transform;
-      }
-
-      .keyword-carousel__group {
-        display: flex;
-        flex: 0 0 auto;
-        align-items: center;
-        gap: clamp(24px, 3vw, 44px);
-        margin: 0;
-        padding: 19px 22px;
-        list-style: none;
-      }
-
-      .keyword-carousel__item {
-        display: inline-flex;
-        align-items: center;
-        gap: clamp(24px, 3vw, 44px);
-        color: #fff;
-        font-family: var(--serif);
-        font-size: clamp(18px, 1.8vw, 24px);
-        line-height: 1.1;
-        white-space: nowrap;
-      }
-
-      .keyword-carousel__item::after {
-        width: 10px;
-        height: 10px;
-        flex: 0 0 10px;
-        border-radius: 50%;
-        background: var(--orange);
-        box-shadow: 0 0 10px rgb(244 71 11 / 52%);
-        content: "";
-      }
-
-      .keyword-carousel:hover .keyword-carousel__track {
-        animation-play-state: paused;
-      }
-
-      @keyframes keyword-loop {
-        from {
-          transform: translateX(0);
-        }
-        to {
-          transform: translateX(-50%);
-        }
-      }
-
-      .intro {
-        padding: 54px 0 30px;
-      }
+      .intro { padding: 30px 0 24px; }
 
       .intro__layout {
-        display: grid;
-        grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
-        grid-template-areas: "copy gallery";
-        align-items: start;
-        gap: clamp(38px, 4vw, 58px);
-      }
-
-      .intro__copy {
-        grid-area: copy;
-        padding-top: 7px;
-      }
-
-      .intro__copy h2 {
-        max-width: 540px;
-        margin-bottom: 14px;
-        color: var(--navy);
-        font-size: clamp(38px, 4.1vw, 58px);
-        line-height: 0.99;
-      }
-
-      .intro__copy h2 span {
-        display: block;
-        color: var(--orange);
-      }
-
-      .intro__copy p {
-        max-width: 565px;
-        margin-bottom: 11px;
-        color: var(--muted);
-        font-size: 16px;
-        line-height: 1.6;
-      }
-
-      .intro__copy p:last-child {
-        margin-bottom: 0;
+        grid-template-columns: 1fr;
+        grid-template-areas: "gallery" "copy";
+        gap: 24px;
       }
 
       .photo-collage {
-        display: grid;
-        grid-area: gallery;
-        aspect-ratio: 1.08;
-        grid-template-columns: 1fr 1fr;
-        grid-template-rows: minmax(0, 1.15fr) minmax(0, 0.9fr);
-        gap: 9px;
+        grid-template-rows: minmax(120px, 1.2fr) minmax(95px, 1fr);
+        gap: 7px;
       }
 
       .photo-collage img {
-        width: 100%;
-        height: 100%;
-        min-height: 0;
-        border: 2px solid var(--orange);
-        border-radius: 14px;
-        object-fit: cover;
+        border-width: 1.5px;
+        border-radius: 11px;
       }
 
-      .photo-collage img:first-child {
-        grid-column: 1 / -1;
-        object-position: center 43%;
+      .intro__copy { text-align: center; }
+
+      .intro__copy h2 {
+        margin: 0 auto 11px;
+        font-size: clamp(34px, 8.8vw, 43px);
+        line-height: .98;
       }
 
-      .photo-collage img:nth-child(2) {
-        object-position: 36% center;
+      .intro__copy p {
+        margin-bottom: 9px;
+        font-size: 14px;
+        line-height: 1.55;
+        text-align: left;
       }
 
-      .photo-collage img:nth-child(3) {
-        object-position: 49% center;
-      }
-
-      .offers {
-        padding: 27px 0 70px;
-      }
+      .offers { padding: 23px 0 46px; }
 
       .offers__grid {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: clamp(32px, 5vw, 76px);
+        grid-template-columns: 1fr;
+        gap: 43px;
       }
 
       .offer__eyebrow {
-        display: block;
-        margin-bottom: 8px;
-        color: var(--orange);
-        font-size: 12px;
-        font-weight: 600;
-        letter-spacing: 0.33em;
-        text-transform: uppercase;
-      }
-
-      .offer {
-        display: flex;
-        flex-direction: column;
-      }
-
-      .offer--teams .offer__eyebrow {
-        color: #6681c8;
+        margin-bottom: 7px;
+        font-size: 10px;
+        letter-spacing: .31em;
       }
 
       .offer h2 {
-        max-width: 550px;
-        min-height: 4.05em;
-        margin-bottom: 14px;
-        color: var(--navy);
-        font-size: clamp(36px, 3.35vw, 46px);
-        line-height: 0.99;
+        min-height: 0;
+        margin-bottom: 9px;
+        font-size: clamp(36px, 9vw, 45px);
+        line-height: .98;
       }
 
       .offer__description {
-        min-height: 100px;
-        margin-bottom: 18px;
-        color: var(--muted);
-        font-size: 16px;
-        line-height: 1.6;
+        min-height: 0;
+        margin-bottom: 15px;
+        font-size: 14px;
+        line-height: 1.55;
       }
 
       .check-list {
-        display: grid;
-        grid-auto-rows: 1fr;
-        gap: 8px;
-        margin: 0 0 24px;
-        padding: 0;
-        list-style: none;
+        gap: 7px;
+        margin-bottom: 19px;
       }
 
       .check-list li {
-        display: flex;
-        min-height: 46px;
-        align-items: center;
-        gap: 13px;
-        padding: 8px 14px;
-        border-radius: 10px;
-        background: #dedfe1;
-        color: #48546a;
-        font-size: 15px;
-        line-height: 1.35;
+        min-height: 42px;
+        gap: 10px;
+        padding: 8px 12px;
+        border-radius: 9px;
+        font-size: 12px;
+        line-height: 1.4;
       }
 
       .check-list li::before {
-        width: 12px;
-        height: 12px;
-        flex: 0 0 12px;
-        border-radius: 50%;
-        background: var(--orange);
-        box-shadow: 0 0 9px rgb(244 71 11 / 42%);
-        content: "";
-      }
-
-      .offer--teams .check-list li::before {
-        background: var(--navy);
-        box-shadow: 0 0 8px rgb(16 35 74 / 28%);
+        width: 11px;
+        height: 11px;
+        flex-basis: 11px;
       }
 
       .offer__button {
-        width: 100%;
-        min-height: 58px;
-        padding-inline: 16px;
-        font-size: 17px;
-        margin-top: auto;
+        min-height: 52px;
+        font-size: 15px;
       }
 
-      .process {
-        padding: 25px 0 80px;
-      }
+      .process { padding: 16px 0 45px; }
 
       .process__title {
-        max-width: 650px;
-        margin: 0 auto 42px;
-        color: #151515;
-        font-size: clamp(40px, 4.35vw, 58px);
-        line-height: 1.02;
-        text-align: center;
+        max-width: 420px;
+        margin-bottom: 24px;
+        font-size: clamp(34px, 9vw, 42px);
+        line-height: .98;
       }
 
-      .steps {
-        display: grid;
-        gap: 14px;
-      }
+      .steps { gap: 10px; }
 
       .step {
-        display: grid;
-        min-height: 132px;
-        grid-template-columns: 126px 1fr;
-        align-items: center;
-        padding: 16px 26px;
-        border: 2px solid #758bc8;
-        border-radius: 28px;
-        background: #dedfe1;
+        min-height: 106px;
+        grid-template-columns: 54px 1fr;
+        gap: 9px;
+        padding: 9px 10px;
+        border-width: 1.5px;
+        border-radius: 19px;
       }
 
       .step__number {
-        display: grid;
-        width: 98px;
-        height: 98px;
-        place-items: center;
-        border-radius: 50%;
-        background: linear-gradient(135deg, #ff4d08, #c93606);
-        box-shadow: 0 5px 12px rgb(198 53 5 / 20%);
-        color: #fff;
-        font-family: var(--serif);
-        font-size: 51px;
-        line-height: 1;
+        width: 45px;
+        height: 45px;
+        font-size: 25px;
       }
 
       .step h3 {
-        margin: 0 0 5px;
-        color: #111;
-        font-size: clamp(30px, 3vw, 42px);
+        margin-bottom: 4px;
+        font-size: clamp(21px, 5.4vw, 26px);
         line-height: 1.02;
       }
 
       .step p {
-        max-width: 790px;
-        margin: 0;
-        color: #303746;
-        font-size: 15px;
-        line-height: 1.45;
+        font-size: 12px;
+        line-height: 1.42;
       }
 
-      .about {
-        position: relative;
-        min-height: 680px;
-        height: clamp(680px, 59vw, 780px);
-        overflow: hidden;
-        background: var(--navy);
-        color: #fff;
-        isolation: isolate;
-      }
-
-      .about__image,
-      .about__image img {
-        position: absolute;
-        z-index: -2;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-      }
-
-      .about__image img {
-        object-fit: cover;
-        object-position: center top;
-      }
+      .about { min-height: 660px; }
+      .about__image img { object-position: center top; }
 
       .about::after {
-        position: absolute;
-        z-index: -1;
-        inset: 0;
-        background: linear-gradient(90deg, rgb(13 31 68 / 20%), transparent 72%);
-        content: "";
+        background: linear-gradient(
+          180deg,
+          transparent 17%,
+          rgb(11 30 67 / 18%) 48%,
+          rgb(11 30 67 / 96%) 100%
+        );
       }
 
       .about__copy {
-        position: absolute;
-        top: 50%;
-        left: max(7%, calc((100% - var(--page-width)) / 2));
-        width: min(37%, 470px);
-        transform: translateY(-50%);
+        top: auto;
+        right: 25px;
+        bottom: 28px;
+        left: 25px;
+        width: auto;
+        max-width: 520px;
+        margin-inline: auto;
+        transform: none;
+        text-align: center;
       }
 
       .about h2 {
-        margin-bottom: 16px;
-        font-size: clamp(48px, 5vw, 68px);
-        line-height: 0.98;
+        margin-bottom: 10px;
+        font-size: 43px;
       }
 
       .about p {
+        margin-bottom: 8px;
+        font-size: 13px;
+        line-height: 1.5;
+        text-align: left;
+      }
+
+      .about__button {
+        min-height: 50px;
+        margin-top: 10px;
+        font-size: 16px;
+      }
+
+      .blog { padding: 47px 0 52px; }
+      .blog__heading { margin-bottom: 25px; }
+
+      .blog__heading .eyebrow {
+        margin-bottom: 10px;
+        font-size: 10px;
+      }
+
+      .blog__heading h2 {
+        font-size: clamp(32px, 8.5vw, 41px);
+        line-height: .98;
+      }
+
+      .blog__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+
+      .article-card {
+        border-width: 1.5px;
+        border-radius: 23px;
+      }
+
+      .article-card__summary {
+        min-height: 0;
+        padding: 23px 21px 19px;
+      }
+
+      .article-card__summary h3 {
+        min-height: 0;
         margin-bottom: 12px;
-        color: rgb(255 255 255 / 90%);
+        font-size: 27px;
+        line-height: 1.04;
+      }
+
+      .article-card__summary p {
+        min-height: 0;
+        margin-bottom: 17px;
         font-size: 16px;
         line-height: 1.55;
       }
 
-      .about__button {
-        width: min(100%, 500px);
-        margin-top: 17px;
-        min-height: 58px;
-        font-size: 18px;
-      }
-
-      .blog {
-        padding: 78px 0 84px;
-      }
-
-      .blog__heading {
-        max-width: 840px;
-        margin: 0 auto 44px;
-        text-align: center;
-      }
-
-      .blog__heading .eyebrow {
-        margin-bottom: 14px;
-      }
-
-      .blog__heading h2 {
-        margin-bottom: 0;
-        color: var(--navy);
-        font-size: clamp(38px, 3.8vw, 52px);
-        line-height: 1.02;
-      }
-
-      .blog__grid {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        align-items: start;
-        gap: 22px;
-      }
-
-      .article-card {
-        overflow: hidden;
-        border: 2px solid var(--orange);
-        border-radius: 29px;
-        background: linear-gradient(155deg, #f0f0f0, #d7d8da);
-        box-shadow: 0 5px 13px rgb(242 70 15 / 20%);
-      }
-
-      .article-card__summary {
-        display: flex;
-        min-height: 360px;
-        flex-direction: column;
-        align-items: flex-start;
-        padding: 28px 25px 23px;
-        cursor: pointer;
-        list-style: none;
-      }
-
-      .article-card__summary::-webkit-details-marker {
-        display: none;
-      }
-
-      .article-card__summary h3 {
-        min-height: 3.25em;
-        margin-bottom: 16px;
-        color: #202020;
-        font-size: clamp(24px, 2.3vw, 31px);
-        line-height: 1.08;
-      }
-
-      .article-card__summary p {
-        min-height: 5em;
-        margin-bottom: 23px;
-        color: #4e5767;
-        font-size: 15px;
-        line-height: 1.5;
-      }
-
       .article-card__button {
-        min-height: 42px;
-        margin-top: auto;
-        padding: 10px 20px;
+        min-height: 46px;
+        padding: 10px 21px;
         font-size: 15px;
-      }
-
-      .article-card[open] .article-card__button::after {
-        content: "  −";
-      }
-
-      .article-card:not([open]) .article-card__button::after {
-        content: "  +";
-      }
-
-      .article-card__body {
-        padding: 0 25px 26px;
-        border-top: 1px solid rgb(25 39 70 / 16%);
-        color: #39465d;
-        font-size: 15px;
-        line-height: 1.6;
-      }
-
-      .article-card__body p {
-        margin: 18px 0 0;
       }
 
       .contact {
-        position: relative;
-        min-height: 680px;
-        overflow: hidden;
-        background: var(--navy-deep);
-        color: #fff;
-        isolation: isolate;
+        min-height: 0;
+        height: 220vw;
+        max-height: 900px;
       }
 
-      .contact__image,
-      .contact__image img {
-        position: absolute;
-        z-index: -2;
-        inset: 0;
-        width: 100%;
-        height: 100%;
-      }
-
-      .contact__image img {
-        object-fit: cover;
-        object-position: center;
-      }
+      .contact__image img { object-position: center; }
 
       .contact__copy {
-        position: absolute;
-        top: 50%;
-        left: max(5.5%, calc((100% - var(--page-width)) / 2));
-        width: min(40%, 500px);
-        transform: translateY(-50%);
-      }
-
-      .contact h2 {
-        margin-bottom: 18px;
-        font-size: clamp(40px, 3.8vw, 52px);
-        line-height: 0.98;
-      }
-
-      .contact p {
-        margin-bottom: 21px;
-        color: rgb(255 255 255 / 88%);
-        font-size: 16px;
-        line-height: 1.6;
-      }
-
-      .contact__actions {
-        display: grid;
-        justify-items: start;
-        gap: 12px;
-      }
-
-      .contact__actions .button {
-        width: min(100%, 380px);
-        min-height: 54px;
-        font-size: 18px;
-      }
-
-      .faq {
-        padding: 80px 0 84px;
-        background: #fff;
-      }
-
-      .faq__heading {
-        max-width: 760px;
-        margin: 0 auto 36px;
+        top: 8%;
+        right: 25px;
+        left: 25px;
+        width: auto;
+        max-width: 500px;
+        margin-inline: auto;
+        transform: none;
         text-align: center;
       }
 
-      .faq__heading h2 {
-        margin-bottom: 11px;
-        color: var(--navy);
-        font-size: clamp(42px, 4.5vw, 60px);
-        line-height: 1;
+      .contact h2 {
+        margin-bottom: 12px;
+        font-size: clamp(35px, 9vw, 44px);
+        line-height: .98;
       }
 
-      .faq__heading p {
-        margin-bottom: 0;
-        color: var(--muted);
-        font-size: 16px;
+      .contact p {
+        margin-bottom: 14px;
+        font-size: 13px;
         line-height: 1.5;
       }
 
-      .faq__list {
-        display: grid;
-        max-width: 1000px;
-        gap: 13px;
-        margin-inline: auto;
+      .contact__actions {
+        justify-items: center;
+        gap: 8px;
       }
 
-      .faq-item {
-        overflow: hidden;
-        padding: 2px;
-        border-radius: 18px;
-        background: linear-gradient(105deg, #122654 0%, #8ea9ee 48%, #476bc4 100%);
+      .contact__actions .button {
+        min-height: 48px;
+        font-size: 15px;
       }
+
+      .faq { padding: 49px 0 52px; }
+      .faq__heading { margin-bottom: 23px; }
+
+      .faq__heading h2 {
+        margin-bottom: 9px;
+        font-size: clamp(35px, 9vw, 43px);
+      }
+
+      .faq__heading p {
+        font-size: 14px;
+        line-height: 1.5;
+      }
+
+      .faq__list { gap: 9px; }
+      .faq-item { border-radius: 15px; }
 
       .faq-item summary {
-        display: flex;
-        min-height: 72px;
-        align-items: center;
-        justify-content: space-between;
-        gap: 20px;
-        padding: 18px 24px;
-        color: var(--navy);
-        cursor: pointer;
-        font-family: var(--serif);
-        font-size: clamp(21px, 2.1vw, 28px);
+        min-height: 68px;
+        gap: 12px;
+        padding: 14px 14px 14px 16px;
+        font-size: 20px;
         line-height: 1.12;
-        list-style: none;
-        background: #fff;
-        border-radius: 16px;
-      }
-
-      .faq-item summary::-webkit-details-marker {
-        display: none;
       }
 
       .faq-item__arrow {
-        position: relative;
-        display: grid;
-        width: 38px;
-        height: 38px;
-        flex: 0 0 38px;
-        place-items: center;
-        border-radius: 50%;
-        background: rgb(244 71 11 / 10%);
-        transition: transform 180ms ease, background 180ms ease;
+        width: 32px;
+        height: 32px;
+        flex-basis: 32px;
       }
 
       .faq-item__arrow::before {
-        width: 11px;
-        height: 11px;
-        margin-top: -5px;
-        border-right: 3px solid var(--orange);
-        border-bottom: 3px solid var(--orange);
-        content: "";
-        transform: rotate(45deg);
-      }
-
-      .faq-item[open] .faq-item__arrow {
-        background: var(--orange);
-        transform: rotate(180deg);
-      }
-
-      .faq-item[open] .faq-item__arrow::before {
-        border-color: #fff;
-      }
-
-      .faq-item[open] summary {
-        border-radius: 16px 16px 0 0;
+        width: 9px;
+        height: 9px;
+        border-width: 2.5px;
       }
 
       .faq-item__answer {
-        max-width: 870px;
-        margin: 0;
-        padding: 0 80px 22px 24px;
-        color: #566176;
-        font-size: 16px;
-        line-height: 1.6;
-        background: #fff;
-        border-radius: 0 0 16px 16px;
+        padding: 0 17px 18px;
+        font-size: 13px;
+        line-height: 1.5;
       }
 
-      .footer {
-        padding: 42px 0 37px;
-        background: linear-gradient(110deg, #f5470b, #d83e04);
-        color: #fff;
-      }
-
-      .footer__inner {
-        display: flex;
-        align-items: flex-start;
-        justify-content: space-between;
-        gap: 30px;
-      }
+      .footer { padding: 31px 0 29px; }
+      .footer__inner { display: block; }
 
       .footer__brand {
-        max-width: 380px;
-        margin: 0;
-        font-size: 17px;
-        line-height: 1.3;
-      }
-
-      .footer__brand strong {
-        display: block;
-        font-weight: 500;
+        margin-bottom: 15px;
+        font-size: 15px;
+        line-height: 1.28;
       }
 
       .footer__links {
-        display: flex;
+        justify-content: flex-start;
+        gap: 6px 8px;
+        margin: 0;
+      }
+
+      .footer__links a { font-size: 13px; }
+
+      .reading-header__inner {
+        min-height: 94px;
+        gap: 18px;
+        padding-block: 18px;
+      }
+
+      .reading-logo { flex-basis: 140px; }
+      .reading-logo img { max-height: 60px; }
+      .reading-header__back { font-size: 14px; }
+
+      .post {
+        width: min(calc(100% - 38px), 560px);
+        padding: 36px 0 48px;
+      }
+
+      .post__breadcrumb { margin-bottom: 26px; }
+
+      .post__header .eyebrow {
+        font-size: 14px;
+        letter-spacing: .1em;
+      }
+
+      .post h1 { font-size: clamp(32px, 8.6vw, 44px); }
+      .post__description { font-size: 18px; }
+
+      .post__body {
+        padding-top: 26px;
+        font-size: 16px;
+        line-height: 1.8;
+      }
+
+      .post__body h2 {
+        margin-top: 32px;
+        font-size: 28px;
+      }
+
+      .post__cta { padding: 24px 20px; }
+      .post__cta h2 { font-size: 27px; }
+      .post__related-links a { font-size: 22px; }
+    }
+
+    @media (max-width: 360px) {
+      .section-shell { width: calc(100% - 30px); }
+      .hero__content { padding-inline: 16px; }
+      .site-logo { left: 16px; }
+      .hero h1 { font-size: 39px; }
+      .hero__lead { font-size: 16px; }
+
+      .step {
+        grid-template-columns: 44px 1fr;
+        gap: 7px;
+        padding-inline: 8px;
+      }
+
+      .step__number {
+        width: 39px;
+        height: 39px;
+        font-size: 22px;
+      }
+
+      .step h3 { font-size: 20px; }
+      .faq-item summary { font-size: 18px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+
+      *, *::before, *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+      }
+
+      .keyword-carousel__track {
+        width: 100%;
+        animation: none !important;
+        transform: none;
+      }
+
+      .keyword-carousel__group--primary {
+        width: 100%;
         flex-wrap: wrap;
-        justify-content: flex-end;
-        gap: 8px 14px;
-        margin: 3px 0 0;
-        padding: 0;
-        list-style: none;
+        justify-content: center;
+        gap: 12px 20px;
       }
 
-      .footer__links a {
-        color: rgb(255 255 255 / 94%);
-        font-family: var(--serif);
-        font-size: 15px;
-        text-decoration: none;
+      .keyword-carousel__group--copy { display: none; }
+      .keyword-carousel__item { font-size: 16px; }
+
+      .site-logo.is-entering {
+        animation: none;
+        opacity: 1;
+        transform: none;
       }
-
-      .footer__links a:hover {
-        text-decoration: underline;
-        text-underline-offset: 3px;
-      }
-
-      @media (max-width: 760px) {
-        .section-shell {
-          width: min(calc(100% - 38px), 560px);
-        }
-
-        .hero {
-          min-height: 680px;
-          height: min(220vw, 900px);
-        }
-
-        .hero__image img {
-          object-position: center 24%;
-        }
-
-        .site-logo {
-          width: clamp(132px, 40vw, 175px);
-          max-height: 70px;
-          margin-bottom: 18px;
-        }
-
-        .site-logo img {
-          max-height: 70px;
-        }
-
-        .hero::after {
-          background: linear-gradient(180deg, transparent 35%, rgb(7 20 46 / 30%) 56%, rgb(7 20 46 / 94%) 100%);
-        }
-
-        .hero__content {
-          top: auto;
-          right: 22px;
-          bottom: 5.2%;
-          left: 22px;
-          width: auto;
-          max-width: 520px;
-          margin-inline: auto;
-        }
-
-        .hero h1 {
-          max-width: 440px;
-          margin-bottom: 12px;
-          font-size: clamp(41px, 10.2vw, 54px);
-          line-height: 0.98;
-        }
-
-        .hero__lead {
-          max-width: 470px;
-          margin-bottom: 15px;
-          font-size: 14px;
-          line-height: 1.5;
-        }
-
-        .hero__actions {
-          gap: 9px;
-          align-items: stretch;
-        }
-
-        .hero__actions .button {
-          width: 100%;
-          min-width: 0;
-          min-height: 50px;
-          padding: 11px 16px;
-          font-size: 16px;
-        }
-
-        .intro {
-          padding: 30px 0 24px;
-        }
-
-        .intro__layout {
-          grid-template-columns: 1fr;
-          grid-template-areas:
-            "gallery"
-            "copy";
-          gap: 24px;
-        }
-
-        .photo-collage {
-          grid-template-rows: minmax(120px, 1.2fr) minmax(95px, 1fr);
-          gap: 7px;
-        }
-
-        .photo-collage img {
-          border-width: 1.5px;
-          border-radius: 11px;
-        }
-
-        .intro__copy {
-          text-align: center;
-        }
-
-        .intro__copy h2 {
-          margin: 0 auto 11px;
-          font-size: clamp(34px, 8.8vw, 43px);
-          line-height: 0.98;
-        }
-
-        .intro__copy p {
-          margin-bottom: 9px;
-          font-size: 14px;
-          line-height: 1.55;
-          text-align: left;
-        }
-
-        .offers {
-          padding: 23px 0 46px;
-        }
-
-        .offers__grid {
-          grid-template-columns: 1fr;
-          gap: 43px;
-        }
-
-        .offer__eyebrow {
-          margin-bottom: 7px;
-          font-size: 10px;
-          letter-spacing: 0.31em;
-        }
-
-        .offer h2 {
-          min-height: 0;
-          margin-bottom: 9px;
-          font-size: clamp(36px, 9vw, 45px);
-          line-height: 0.98;
-        }
-
-        .offer__description {
-          min-height: 0;
-          margin-bottom: 15px;
-          font-size: 14px;
-          line-height: 1.55;
-        }
-
-        .check-list {
-          gap: 7px;
-          margin-bottom: 19px;
-        }
-
-        .check-list li {
-          min-height: 42px;
-          gap: 10px;
-          padding: 8px 12px;
-          border-radius: 9px;
-          font-size: 12px;
-          line-height: 1.4;
-        }
-
-        .check-list li::before {
-          width: 11px;
-          height: 11px;
-          flex-basis: 11px;
-        }
-
-        .offer__button {
-          min-height: 52px;
-          font-size: 15px;
-        }
-
-        .process {
-          padding: 16px 0 45px;
-        }
-
-        .process__title {
-          max-width: 420px;
-          margin-bottom: 24px;
-          font-size: clamp(34px, 9vw, 42px);
-          line-height: 0.98;
-        }
-
-        .steps {
-          gap: 10px;
-        }
-
-        .step {
-          min-height: 106px;
-          grid-template-columns: 54px 1fr;
-          gap: 9px;
-          padding: 9px 10px;
-          border-width: 1.5px;
-          border-radius: 19px;
-        }
-
-        .step__number {
-          width: 45px;
-          height: 45px;
-          font-size: 25px;
-        }
-
-        .step h3 {
-          margin-bottom: 4px;
-          font-size: clamp(21px, 5.4vw, 26px);
-          line-height: 1.02;
-        }
-
-        .step p {
-          font-size: 12px;
-          line-height: 1.42;
-        }
-
-        .about {
-          min-height: 660px;
-        }
-
-        .about__image img {
-          object-position: center top;
-        }
-
-        .about::after {
-          background: linear-gradient(180deg, transparent 17%, rgb(11 30 67 / 18%) 48%, rgb(11 30 67 / 96%) 100%);
-        }
-
-        .about__copy {
-          top: auto;
-          right: 25px;
-          bottom: 28px;
-          left: 25px;
-          width: auto;
-          max-width: 520px;
-          margin-inline: auto;
-          transform: none;
-          text-align: center;
-        }
-
-        .about h2 {
-          margin-bottom: 10px;
-          font-size: 43px;
-        }
-
-        .about p {
-          margin-bottom: 8px;
-          font-size: 13px;
-          line-height: 1.5;
-          text-align: left;
-        }
-
-        .about__button {
-          min-height: 50px;
-          margin-top: 10px;
-          font-size: 16px;
-        }
-
-        .blog {
-          padding: 47px 0 52px;
-        }
-
-        .blog__heading {
-          margin-bottom: 25px;
-        }
-
-        .blog__heading .eyebrow {
-          margin-bottom: 10px;
-          font-size: 10px;
-        }
-
-        .blog__heading h2 {
-          font-size: clamp(32px, 8.5vw, 41px);
-          line-height: 0.98;
-        }
-
-        .blog__grid {
-          grid-template-columns: 1fr;
-          gap: 20px;
-        }
-
-        .article-card {
-          border-width: 1.5px;
-          border-radius: 23px;
-        }
-
-        .article-card__summary {
-          min-height: 0;
-          padding: 23px 21px 19px;
-        }
-
-        .article-card__summary h3 {
-          margin-bottom: 12px;
-          font-size: 27px;
-          line-height: 1.04;
-        }
-
-        .article-card__summary p {
-          margin-bottom: 17px;
-          font-size: 13px;
-          line-height: 1.55;
-        }
-
-        .article-card__button {
-          min-height: 46px;
-          padding: 10px 21px;
-          font-size: 15px;
-        }
-
-        .article-card__body {
-          padding: 0 21px 20px;
-          font-size: 13px;
-        }
-
-        .contact {
-          min-height: 0;
-          height: 220vw;
-          max-height: 900px;
-        }
-
-        .contact__image img {
-          object-position: center;
-        }
-
-        .contact__copy {
-          top: 8%;
-          right: 25px;
-          left: 25px;
-          width: auto;
-          max-width: 500px;
-          margin-inline: auto;
-          transform: none;
-          text-align: center;
-        }
-
-        .contact h2 {
-          margin-bottom: 12px;
-          font-size: clamp(35px, 9vw, 44px);
-          line-height: 0.98;
-        }
-
-        .contact p {
-          margin-bottom: 14px;
-          font-size: 13px;
-          line-height: 1.5;
-        }
-
-        .contact__actions {
-          justify-items: center;
-          gap: 8px;
-        }
-
-        .contact__actions .button {
-          min-height: 48px;
-          font-size: 15px;
-        }
-
-        .faq {
-          padding: 49px 0 52px;
-        }
-
-        .faq__heading {
-          margin-bottom: 23px;
-        }
-
-        .faq__heading h2 {
-          margin-bottom: 9px;
-          font-size: clamp(35px, 9vw, 43px);
-        }
-
-        .faq__heading p {
-          font-size: 14px;
-          line-height: 1.5;
-        }
-
-        .faq__list {
-          gap: 9px;
-        }
-
-        .faq-item {
-          border-radius: 15px;
-        }
-
-        .faq-item summary {
-          min-height: 68px;
-          gap: 12px;
-          padding: 14px 14px 14px 16px;
-          font-size: 20px;
-          line-height: 1.12;
-        }
-
-        .faq-item__arrow {
-          width: 32px;
-          height: 32px;
-          flex-basis: 32px;
-        }
-
-        .faq-item__arrow::before {
-          width: 9px;
-          height: 9px;
-          border-width: 2.5px;
-        }
-
-        .faq-item__answer {
-          padding: 0 17px 18px;
-          font-size: 13px;
-          line-height: 1.5;
-        }
-
-        .footer {
-          padding: 31px 0 29px;
-        }
-
-        .footer__inner {
-          display: block;
-        }
-
-        .footer__brand {
-          margin-bottom: 15px;
-          font-size: 15px;
-          line-height: 1.28;
-        }
-
-        .footer__links {
-          justify-content: flex-start;
-          gap: 6px 8px;
-          margin: 0;
-        }
-
-        .footer__links a {
-          font-size: 13px;
-        }
-      }
-
-      @media (max-width: 360px) {
-        .section-shell {
-          width: calc(100% - 30px);
-        }
-
-        .hero__content {
-          right: 16px;
-          left: 16px;
-        }
-
-        .hero h1 {
-          font-size: 39px;
-        }
-
-        .hero__lead {
-          font-size: 13px;
-        }
-
-        .step {
-          grid-template-columns: 44px 1fr;
-          gap: 7px;
-          padding-inline: 8px;
-        }
-
-        .step__number {
-          width: 39px;
-          height: 39px;
-          font-size: 22px;
-        }
-
-        .step h3 {
-          font-size: 20px;
-        }
-
-        .faq-item summary {
-          font-size: 18px;
-        }
-      }
-
-      @media (prefers-reduced-motion: reduce) {
-        html {
-          scroll-behavior: auto;
-        }
-
-        *,
-        *::before,
-        *::after {
-          transition-duration: 0.01ms !important;
-          animation-duration: 0.01ms !important;
-        }
-
-        .keyword-carousel__track {
-          width: 100%;
-          animation: none !important;
-          transform: none;
-        }
-
-        .keyword-carousel__group--primary {
-          width: 100%;
-          flex-wrap: wrap;
-          justify-content: center;
-          gap: 12px 20px;
-        }
-
-        .keyword-carousel__group--copy {
-          display: none;
-        }
-
-        .keyword-carousel__item {
-          font-size: 16px;
-        }
-
-        .site-logo.is-entering {
-          animation: none;
-          opacity: 1;
-          transform: none;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <div class="splash-screen" aria-hidden="true">
-      <img class="splash-screen__logo" src="assets/LOGO%20.png" alt="" />
-    </div>
-    <main id="inicio">
-      <section class="hero" aria-labelledby="hero-title">
-        <picture class="hero__image">
-          <source media="(max-width: 760px)" srcset="assets/hero-mobile.png" />
-          <img src="assets/hero-desktop.png" alt="Elton Tarnhovi em um ambiente de desenvolvimento de equipes" fetchpriority="high" />
-        </picture>
-        <div class="hero__content">
-          <a class="site-logo" href="#inicio" aria-label="Voltar ao início do site">
-            <img src="assets/LOGO%20.png" alt="Elton Tarnhovi" />
-          </a>
-          <h1 id="hero-title">Você não precisa se reinventar para crescer. Precisa entender como funciona.</h1>
-          <p class="hero__lead">Autoconhecimento para reconhecer seus talentos, compreender seus padrões de comportamento e transformar essa clareza em escolhas mais conscientes — na vida e no trabalho.</p>
-          <div class="hero__actions">
-            <a class="button" href="#individual">Quero desenvolver meu potencial</a>
-            <a class="button button--blue" href="#empresas">Quero desenvolver minha equipe</a>
-          </div>
+    }
+  </style>
+</head>
+
+<body>
+  <div class="splash-screen" aria-hidden="true">
+    <img class="splash-screen__logo" src="assets/LOGO%20.png" alt="" />
+  </div>
+
+  <main id="inicio">
+    <section class="hero" aria-labelledby="hero-title">
+      <picture class="hero__image">
+        <source media="(max-width: 760px)" srcset="assets/hero-mobile.png" />
+        <img src="assets/hero-desktop.png" alt="Elton Tarnhovi em um ambiente de desenvolvimento de equipes" fetchpriority="high" />
+      </picture>
+
+      <div class="hero__content">
+        <a class="site-logo" href="#inicio" aria-label="Voltar ao início do site">
+          <img src="assets/LOGO%20.png" alt="Elton Tarnhovi" />
+        </a>
+
+        <h1 id="hero-title">Você não precisa se reinventar para crescer. Precisa entender como funciona.</h1>
+        <p class="hero__lead">Autoconhecimento para reconhecer seus talentos, compreender seus padrões de comportamento e transformar essa clareza em escolhas mais conscientes — na vida e no trabalho.</p>
+
+        <div class="hero__actions">
+          <a class="button" href="#individual">Quero desenvolver meu potencial</a>
+          <a class="button button--blue" href="#empresas">Quero desenvolver minha equipe</a>
         </div>
-      </section>
-
-      <section class="keyword-carousel" aria-label="Temas de desenvolvimento">
-        <div class="keyword-carousel__viewport">
-          <div class="keyword-carousel__track">
-            <ul class="keyword-carousel__group keyword-carousel__group--primary">
-              <li class="keyword-carousel__item">Autoconhecimento</li>
-              <li class="keyword-carousel__item">Comportamento</li>
-              <li class="keyword-carousel__item">Talentos</li>
-              <li class="keyword-carousel__item">Motivações</li>
-              <li class="keyword-carousel__item">Carreira</li>
-              <li class="keyword-carousel__item">Liderança</li>
-              <li class="keyword-carousel__item">Desenvolvimento de equipes</li>
-              <li class="keyword-carousel__item">Comunicação</li>
-              <li class="keyword-carousel__item">Colaboração</li>
-            </ul>
-            <ul class="keyword-carousel__group keyword-carousel__group--copy" aria-hidden="true">
-              <li class="keyword-carousel__item">Autoconhecimento</li>
-              <li class="keyword-carousel__item">Comportamento</li>
-              <li class="keyword-carousel__item">Talentos</li>
-              <li class="keyword-carousel__item">Motivações</li>
-              <li class="keyword-carousel__item">Carreira</li>
-              <li class="keyword-carousel__item">Liderança</li>
-              <li class="keyword-carousel__item">Desenvolvimento de equipes</li>
-              <li class="keyword-carousel__item">Comunicação</li>
-              <li class="keyword-carousel__item">Colaboração</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="intro section-shell" aria-labelledby="intro-title">
-        <div class="intro__layout">
-          <div class="photo-collage" aria-label="Elton em palestras e atividades com equipes">
-            <img src="assets/team-session.png" alt="Elton ao lado de um grupo de participantes" loading="lazy" />
-            <img src="assets/event-blue.png" alt="Elton falando em um evento" loading="lazy" />
-            <img src="assets/event-stage.png" alt="Elton conduzindo uma apresentação no palco" loading="lazy" />
-          </div>
-          <div class="intro__copy">
-            <h2 id="intro-title">Autoconhecimento <span>aplicado à vida real</span></h2>
-            <p>Entender como você pensa, age e toma decisões pode abrir novas possibilidades para sua vida profissional e pessoal.</p>
-            <p>O autoconhecimento ajuda a reconhecer preferências comportamentais, talentos e motivações. Com essa clareza, fica mais fácil refletir sobre escolhas, relações e caminhos de desenvolvimento.</p>
-            <p>O objetivo é levar a reflexão para a prática: compreender o que faz sentido para você e definir próximos passos possíveis.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="offers section-shell" aria-label="Formas de desenvolvimento">
-        <div class="offers__grid">
-          <article class="offer" id="individual">
-            <span class="offer__eyebrow">Para você e sua carreira</span>
-            <h2>Desenvolva seu potencial com mais clareza</h2>
-            <p class="offer__description">Cada pessoa tem um jeito próprio de agir, aprender, se comunicar e lidar com desafios. Compreender essas características pode ajudar a enxergar melhor seus recursos e a pensar com mais consciência sobre seus objetivos.</p>
-            <ul class="check-list">
-              <li>reconhecer talentos e pontos de atenção;</li>
-              <li>compreender preferências comportamentais e motivações;</li>
-              <li>refletir sobre escolhas e objetivos profissionais;</li>
-              <li>desenvolver mais consciência nas relações de trabalho;</li>
-              <li>transformar aprendizados em ações para o seu dia a dia.</li>
-            </ul>
-            <a class="button offer__button" href="#contato">Quero conversar sobre meu desenvolvimento</a>
-          </article>
-
-          <article class="offer offer--teams" id="empresas">
-            <span class="offer__eyebrow">Para empresas e equipes</span>
-            <h2>Desenvolvimento começa com uma compreensão melhor das pessoas</h2>
-            <p class="offer__description">Equipes são formadas por pessoas com diferentes talentos, motivações e formas de trabalhar. Quando essas diferenças são compreendidas, líderes e equipes podem conversar melhor sobre colaboração, comunicação e desenvolvimento.</p>
-            <ul class="check-list">
-              <li>autoconhecimento e comportamento no trabalho;</li>
-              <li>talentos, competências e motivações;</li>
-              <li>comunicação e relações profissionais;</li>
-              <li>desenvolvimento de liderança;</li>
-              <li>colaboração entre pessoas com perfis diferentes.</li>
-            </ul>
-            <a class="button button--blue offer__button" href="#contato">Quero conversar sobre minha equipe</a>
-          </article>
-        </div>
-      </section>
-
-      <section class="process section-shell" aria-labelledby="process-title">
-        <h2 class="process__title" id="process-title">Como levar o autoconhecimento para a prática?</h2>
-        <div class="steps">
-          <article class="step">
-            <span class="step__number" aria-hidden="true">1</span>
-            <div>
-              <h3>Compreender o contexto</h3>
-              <p>O ponto de partida é entender o que você, sua equipe ou sua organização busca desenvolver.</p>
-            </div>
-          </article>
-          <article class="step">
-            <span class="step__number" aria-hidden="true">2</span>
-            <div>
-              <h3>Reconhecer padrões e recursos</h3>
-              <p>A reflexão sobre comportamentos, talentos e motivações ajuda a ampliar a compreensão sobre como cada pessoa e equipe se relaciona.</p>
-            </div>
-          </article>
-          <article class="step">
-            <span class="step__number" aria-hidden="true">3</span>
-            <div>
-              <h3>Transformar clareza em próximos passos</h3>
-              <p>O aprendizado ganha sentido quando pode ser aplicado em escolhas, conversas e objetivos de desenvolvimento.</p>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="about" id="sobre" aria-labelledby="about-title">
-        <picture class="about__image">
-          <source media="(max-width: 760px)" srcset="assets/about-mobile.png" />
-          <img src="assets/about-desktop.png" alt="Elton Tarnhovi em seu escritório" loading="lazy" />
-        </picture>
-        <div class="about__copy">
-          <h2 id="about-title">Sobre Elton</h2>
-          <p>Sou Elton Tarnhovi, Master Trainer da Innermetrix. Trabalho com desenvolvimento humano e profissional, ajudando pessoas, lideranças e equipes a ampliar o autoconhecimento e aplicá-lo no cotidiano.</p>
-          <p>Minha atuação conecta temas como comportamento, talentos, motivações e desenvolvimento. Acredito que compreender melhor como funcionamos pode nos ajudar a fazer escolhas mais conscientes e construir relações de trabalho mais produtivas.</p>
-          <a class="button about__button" href="#blog">Conheça meu trabalho</a>
-        </div>
-      </section>
-
-      <section class="blog" id="blog" aria-labelledby="blog-title">
-        <div class="section-shell">
-          <div class="blog__heading">
-            <span class="eyebrow">Blog</span>
-            <h2 id="blog-title">Ideias para compreender melhor você e as pessoas com quem trabalha</h2>
-          </div>
-          <div class="blog__grid">
-            <details class="article-card">
-              <summary class="article-card__summary">
-                <h3>Como o autoconhecimento pode ajudar nas decisões de carreira?</h3>
-                <p>Entenda como reconhecer seus interesses, talentos e motivações pode apoiar suas escolhas profissionais.</p>
-                <span class="button article-card__button">Leia o Artigo</span>
-              </summary>
-              <div class="article-card__body">
-                <p>Decisões profissionais ficam mais conscientes quando você consegue observar o que valoriza, quais atividades despertam seu interesse e em quais situações seus talentos aparecem com mais naturalidade.</p>
-                <p>Esse olhar não entrega uma resposta pronta. Ele ajuda a organizar perguntas, reconhecer pontos de atenção e comparar caminhos de acordo com o momento que você está vivendo.</p>
-              </div>
-            </details>
-            <details class="article-card">
-              <summary class="article-card__summary">
-                <h3>O que o perfil comportamental revela sobre seu jeito de trabalhar?</h3>
-                <p>Uma introdução às preferências comportamentais e ao papel que elas podem ter na vida profissional.</p>
-                <span class="button article-card__button">Leia o Artigo</span>
-              </summary>
-              <div class="article-card__body">
-                <p>Um perfil comportamental pode oferecer uma linguagem para refletir sobre preferências: como você tende a se comunicar, tomar decisões e responder a diferentes situações no trabalho.</p>
-                <p>Usado como ponto de partida para uma conversa, esse tipo de reflexão pode ampliar a compreensão sobre si e sobre as pessoas com quem você trabalha.</p>
-              </div>
-            </details>
-            <details class="article-card">
-              <summary class="article-card__summary">
-                <h3>Perfil comportamental: como usar uma avaliação sem se limitar a rótulos</h3>
-                <p>Veja como interpretar informações sobre comportamento considerando o contexto e a individualidade de cada pessoa.</p>
-                <span class="button article-card__button">Leia o Artigo</span>
-              </summary>
-              <div class="article-card__body">
-                <p>Uma avaliação é mais útil quando abre possibilidades de reflexão. Ela descreve tendências e preferências em determinado contexto; não resume todas as capacidades, experiências ou escolhas de uma pessoa.</p>
-                <p>Conectar os resultados à história, aos objetivos e ao ambiente de cada pessoa ajuda a transformar informações em conversas e próximos passos mais cuidadosos.</p>
-              </div>
-            </details>
-          </div>
-        </div>
-      </section>
-
-      <section class="contact" id="contato" aria-labelledby="contact-title">
-        <picture class="contact__image">
-          <source media="(max-width: 760px)" srcset="assets/contact-mobile.png" />
-          <img src="assets/contact-desktop.png" alt="Computador com o canal de Elton no YouTube e celular com uma conversa no WhatsApp" loading="lazy" />
-        </picture>
-        <div class="contact__copy">
-          <h2 id="contact-title">O próximo passo começa com uma conversa e com a descoberta do meu método</h2>
-          <p>Entenda como reconhecer seus interesses, talentos e motivações pode apoiar suas escolhas profissionais.</p>
-          <div class="contact__actions">
-            <a class="button" href="#sobre">Falar com Elton</a>
-            <a class="button button--blue" href="#blog">Assistir aos meus conteúdos</a>
-          </div>
-        </div>
-      </section>
-
-      <section class="faq" aria-labelledby="faq-title">
-        <div class="section-shell">
-          <div class="faq__heading">
-            <span class="eyebrow">Dúvidas comuns</span>
-            <h2 id="faq-title">Perguntas frequentes</h2>
-            <p>Entenda melhor como o autoconhecimento pode apoiar pessoas, lideranças e equipes.</p>
-          </div>
-          <div class="faq__list">
-            <details class="faq-item">
-              <summary>O que é autoconhecimento aplicado ao trabalho?<span class="faq-item__arrow" aria-hidden="true"></span></summary>
-              <p class="faq-item__answer">É compreender melhor seus talentos, preferências, motivações e padrões de comportamento para refletir sobre escolhas, relações profissionais e caminhos de desenvolvimento.</p>
-            </details>
-            <details class="faq-item">
-              <summary>Como funciona o desenvolvimento individual?<span class="faq-item__arrow" aria-hidden="true"></span></summary>
-              <p class="faq-item__answer">O trabalho começa entendendo seu contexto e o que você deseja desenvolver. A partir daí, a reflexão sobre comportamentos e recursos pode ajudar a definir próximos passos ligados à sua realidade.</p>
-            </details>
-            <details class="faq-item">
-              <summary>O trabalho também pode ser feito com equipes e empresas?<span class="faq-item__arrow" aria-hidden="true"></span></summary>
-              <p class="faq-item__answer">Sim. O autoconhecimento também pode apoiar conversas sobre comunicação, colaboração, liderança e desenvolvimento entre pessoas com diferentes talentos e formas de trabalhar.</p>
-            </details>
-            <details class="faq-item">
-              <summary>Uma avaliação de perfil define quem eu sou?<span class="faq-item__arrow" aria-hidden="true"></span></summary>
-              <p class="faq-item__answer">Não. Uma avaliação oferece informações sobre tendências e preferências. Ela serve como ponto de partida para reflexão e conversa, considerando sempre o contexto e a individualidade de cada pessoa.</p>
-            </details>
-            <details class="faq-item">
-              <summary>Como posso começar uma conversa com Elton?<span class="faq-item__arrow" aria-hidden="true"></span></summary>
-              <p class="faq-item__answer">O primeiro passo é compartilhar o que você ou sua equipe busca desenvolver. Essa conversa ajuda a entender o contexto e pensar em possibilidades de trabalho adequadas a cada objetivo.</p>
-            </details>
-          </div>
-        </div>
-      </section>
-    </main>
-
-    <footer class="footer">
-      <div class="footer__inner section-shell">
-        <p class="footer__brand"><strong>Elton Tarnhovi</strong>Desenvolvimento pessoal e profissional<br />Master Trainer Innermetrix</p>
-        <nav aria-label="Navegação do rodapé">
-          <ul class="footer__links">
-            <li><a href="#inicio">Início</a></li>
-            <li><a href="#individual">Desenvolvimento individual</a></li>
-            <li><a href="#empresas">Empresas e equipes</a></li>
-            <li><a href="#blog">Conteúdos</a></li>
-            <li><a href="#sobre">Sobre Elton</a></li>
-          </ul>
-        </nav>
       </div>
-    </footer>
-    <script>
-      (() => {
-        const page = document.documentElement;
-        const splash = document.querySelector(".splash-screen");
-        const splashLogo = document.querySelector(".splash-screen__logo");
-        const siteLogo = document.querySelector(".site-logo");
-        const siteLogoImage = siteLogo?.querySelector("img");
-        const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    </section>
 
-        if (!page.classList.contains("has-splash") || !splash || !splashLogo || !siteLogo || !siteLogoImage) {
-          return;
-        }
+    <section class="keyword-carousel" aria-label="Temas de desenvolvimento">
+      <div class="keyword-carousel__viewport">
+        <div class="keyword-carousel__track">
+          <ul class="keyword-carousel__group keyword-carousel__group--primary">
+            <li class="keyword-carousel__item">Autoconhecimento</li>
+            <li class="keyword-carousel__item">Comportamento</li>
+            <li class="keyword-carousel__item">Talentos</li>
+            <li class="keyword-carousel__item">Motivações</li>
+            <li class="keyword-carousel__item">Carreira</li>
+            <li class="keyword-carousel__item">Liderança</li>
+            <li class="keyword-carousel__item">Desenvolvimento de equipes</li>
+            <li class="keyword-carousel__item">Comunicação</li>
+            <li class="keyword-carousel__item">Colaboração</li>
+          </ul>
 
-        let finished = false;
-        let fallbackTimer = null;
+          <ul class="keyword-carousel__group keyword-carousel__group--copy" aria-hidden="true">
+            <li class="keyword-carousel__item">Autoconhecimento</li>
+            <li class="keyword-carousel__item">Comportamento</li>
+            <li class="keyword-carousel__item">Talentos</li>
+            <li class="keyword-carousel__item">Motivações</li>
+            <li class="keyword-carousel__item">Carreira</li>
+            <li class="keyword-carousel__item">Liderança</li>
+            <li class="keyword-carousel__item">Desenvolvimento de equipes</li>
+            <li class="keyword-carousel__item">Comunicação</li>
+            <li class="keyword-carousel__item">Colaboração</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-        const finishSplash = () => {
+    <section class="intro section-shell" aria-labelledby="intro-title">
+      <div class="intro__layout">
+        <div class="photo-collage" aria-label="Elton em palestras e atividades com equipes">
+          <img src="assets/team-session.png" alt="Elton ao lado de um grupo de participantes" loading="lazy" />
+          <img src="assets/event-blue.png" alt="Elton falando em um evento" loading="lazy" />
+          <img src="assets/event-stage.png" alt="Elton conduzindo uma apresentação no palco" loading="lazy" />
+        </div>
+
+        <div class="intro__copy">
+          <h2 id="intro-title">Autoconhecimento <span>aplicado à vida real</span></h2>
+          <p>Entender como você pensa, age e toma decisões pode abrir novas possibilidades para sua vida profissional e pessoal.</p>
+          <p>O autoconhecimento ajuda a reconhecer preferências comportamentais, talentos e motivações. Com essa clareza, fica mais fácil refletir sobre escolhas, relações e caminhos de desenvolvimento.</p>
+          <p>O objetivo é levar a reflexão para a prática: compreender o que faz sentido para você e definir próximos passos possíveis.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="offers section-shell" aria-label="Formas de desenvolvimento">
+      <div class="offers__grid">
+        <article class="offer" id="individual">
+          <span class="offer__eyebrow">Para você e sua carreira</span>
+          <h2>Desenvolva seu potencial com mais clareza</h2>
+          <p class="offer__description">Cada pessoa tem um jeito próprio de agir, aprender, se comunicar e lidar com desafios. Compreender essas características pode ajudar a enxergar melhor seus recursos e a pensar com mais consciência sobre seus objetivos.</p>
+
+          <ul class="check-list">
+            <li>reconhecer talentos e pontos de atenção;</li>
+            <li>compreender preferências comportamentais e motivações;</li>
+            <li>refletir sobre escolhas e objetivos profissionais;</li>
+            <li>desenvolver mais consciência nas relações de trabalho;</li>
+            <li>transformar aprendizados em ações para o seu dia a dia.</li>
+          </ul>
+
+          <a class="button offer__button" href="#contato">Quero conversar sobre meu desenvolvimento</a>
+        </article>
+
+        <article class="offer offer--teams" id="empresas">
+          <span class="offer__eyebrow">Para empresas e equipes</span>
+          <h2>Desenvolvimento começa com uma compreensão melhor das pessoas</h2>
+          <p class="offer__description">Equipes são formadas por pessoas com diferentes talentos, motivações e formas de trabalhar. Quando essas diferenças são compreendidas, líderes e equipes podem conversar melhor sobre colaboração, comunicação e desenvolvimento.</p>
+
+          <ul class="check-list">
+            <li>autoconhecimento e comportamento no trabalho;</li>
+            <li>talentos, competências e motivações;</li>
+            <li>comunicação e relações profissionais;</li>
+            <li>desenvolvimento de liderança;</li>
+            <li>colaboração entre pessoas com perfis diferentes.</li>
+          </ul>
+
+          <a class="button button--blue offer__button" href="#contato">Quero conversar sobre minha equipe</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="process section-shell" aria-labelledby="process-title">
+      <h2 class="process__title" id="process-title">Como levar o autoconhecimento para a prática?</h2>
+
+      <div class="steps">
+        <article class="step">
+          <span class="step__number" aria-hidden="true">1</span>
+          <div>
+            <h3>Compreender o contexto</h3>
+            <p>O ponto de partida é entender o que você, sua equipe ou sua organização busca desenvolver.</p>
+          </div>
+        </article>
+
+        <article class="step">
+          <span class="step__number" aria-hidden="true">2</span>
+          <div>
+            <h3>Reconhecer padrões e recursos</h3>
+            <p>A reflexão sobre comportamentos, talentos e motivações ajuda a ampliar a compreensão sobre como cada pessoa e equipe se relaciona.</p>
+          </div>
+        </article>
+
+        <article class="step">
+          <span class="step__number" aria-hidden="true">3</span>
+          <div>
+            <h3>Transformar clareza em próximos passos</h3>
+            <p>O aprendizado ganha sentido quando pode ser aplicado em escolhas, conversas e objetivos de desenvolvimento.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="sobre" aria-labelledby="about-title">
+      <picture class="about__image">
+        <source media="(max-width: 760px)" srcset="assets/about-mobile.png" />
+        <img src="assets/about-desktop.png" alt="Elton Tarnhovi em seu escritório" loading="lazy" />
+      </picture>
+
+      <div class="about__copy">
+        <h2 id="about-title">Sobre Elton</h2>
+        <p>Sou Elton Tarnhovi, Master Trainer da Innermetrix. Trabalho com desenvolvimento humano e profissional, ajudando pessoas, lideranças e equipes a ampliar o autoconhecimento e aplicá-lo no cotidiano.</p>
+        <p>Minha atuação conecta temas como comportamento, talentos, motivações e desenvolvimento. Acredito que compreender melhor como funcionamos pode nos ajudar a fazer escolhas mais conscientes e construir relações de trabalho mais produtivas.</p>
+        <a class="button about__button" href="#blog">Conheça meu trabalho</a>
+      </div>
+    </section>
+
+    <section class="blog" id="blog" aria-labelledby="blog-title">
+      <div class="section-shell">
+        <div class="blog__heading">
+          <span class="eyebrow">Blog</span>
+          <h2 id="blog-title">Ideias para compreender melhor você e as pessoas com quem trabalha</h2>
+        </div>
+
+        <div class="blog__grid">
+          <article class="article-card">
+            <a class="article-card__summary" href="#artigo/autoconhecimento-decisoes-de-carreira" aria-labelledby="card-autoconhecimento-decisoes-de-carreira">
+              <h3 id="card-autoconhecimento-decisoes-de-carreira">Como o autoconhecimento pode ajudar nas decisões de carreira?</h3>
+              <p>Entenda como reconhecer seus interesses, talentos e motivações pode apoiar suas escolhas profissionais.</p>
+              <span class="button article-card__button">Leia o Artigo</span>
+            </a>
+          </article>
+
+          <article class="article-card">
+            <a class="article-card__summary" href="#artigo/perfil-comportamental-jeito-de-trabalhar" aria-labelledby="card-perfil-comportamental-jeito-de-trabalhar">
+              <h3 id="card-perfil-comportamental-jeito-de-trabalhar">O que o perfil comportamental revela sobre seu jeito de trabalhar?</h3>
+              <p>Uma introdução às preferências comportamentais e ao papel que elas podem ter na vida profissional.</p>
+              <span class="button article-card__button">Leia o Artigo</span>
+            </a>
+          </article>
+
+          <article class="article-card">
+            <a class="article-card__summary" href="#artigo/avaliacao-comportamental-sem-rotulos" aria-labelledby="card-avaliacao-comportamental-sem-rotulos">
+              <h3 id="card-avaliacao-comportamental-sem-rotulos">Perfil comportamental: como usar uma avaliação sem se limitar a rótulos</h3>
+              <p>Veja como interpretar informações sobre comportamento considerando o contexto e a individualidade de cada pessoa.</p>
+              <span class="button article-card__button">Leia o Artigo</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contato" aria-labelledby="contact-title">
+      <picture class="contact__image">
+        <source media="(max-width: 760px)" srcset="assets/contact-mobile.png" />
+        <img src="assets/contact-desktop.png" alt="Computador com o canal de Elton no YouTube e celular com uma conversa no WhatsApp" loading="lazy" />
+      </picture>
+
+      <div class="contact__copy">
+        <h2 id="contact-title">O próximo passo começa com uma conversa e com a descoberta do meu método</h2>
+        <p>Entenda como reconhecer seus interesses, talentos e motivações pode apoiar suas escolhas profissionais.</p>
+
+        <div class="contact__actions">
+          <a class="button" href="#sobre">Falar com Elton</a>
+          <a class="button button--blue" href="#blog">Assistir aos meus conteúdos</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" aria-labelledby="faq-title">
+      <div class="section-shell">
+        <div class="faq__heading">
+          <span class="eyebrow">Dúvidas comuns</span>
+          <h2 id="faq-title">Perguntas frequentes</h2>
+          <p>Entenda melhor como o autoconhecimento pode apoiar pessoas, lideranças e equipes.</p>
+        </div>
+
+        <div class="faq__list">
+          <details class="faq-item">
+            <summary>O que é autoconhecimento aplicado ao trabalho?<span class="faq-item__arrow" aria-hidden="true"></span></summary>
+            <p class="faq-item__answer">É compreender melhor seus talentos, preferências, motivações e padrões de comportamento para refletir sobre escolhas, relações profissionais e caminhos de desenvolvimento.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como funciona o desenvolvimento individual?<span class="faq-item__arrow" aria-hidden="true"></span></summary>
+            <p class="faq-item__answer">O trabalho começa entendendo seu contexto e o que você deseja desenvolver. A partir daí, a reflexão sobre comportamentos e recursos pode ajudar a definir próximos passos ligados à sua realidade.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>O trabalho também pode ser feito com equipes e empresas?<span class="faq-item__arrow" aria-hidden="true"></span></summary>
+            <p class="faq-item__answer">Sim. O autoconhecimento também pode apoiar conversas sobre comunicação, colaboração, liderança e desenvolvimento entre pessoas com diferentes talentos e formas de trabalhar.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Uma avaliação de perfil define quem eu sou?<span class="faq-item__arrow" aria-hidden="true"></span></summary>
+            <p class="faq-item__answer">Não. Uma avaliação oferece informações sobre tendências e preferências. Ela serve como ponto de partida para reflexão e conversa, considerando sempre o contexto e a individualidade de cada pessoa.</p>
+          </details>
+
+          <details class="faq-item">
+            <summary>Como posso começar uma conversa com Elton?<span class="faq-item__arrow" aria-hidden="true"></span></summary>
+            <p class="faq-item__answer">O primeiro passo é compartilhar o que você ou sua equipe busca desenvolver. Essa conversa ajuda a entender o contexto e pensar em possibilidades de trabalho adequadas a cada objetivo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cada artigo possui uma URL interna e uma página de leitura própria. -->
+
+  <main id="article-view" hidden>
+    <header class="reading-header">
+      <div class="reading-header__inner section-shell">
+        <a class="reading-logo" href="#inicio" aria-label="Elton Tarnhovi — início">
+          <img src="assets/LOGO%20.png" alt="Elton Tarnhovi" />
+        </a>
+        <a class="reading-header__back" href="#blog">Voltar ao blog</a>
+      </div>
+    </header>
+
+    <article
+      class="post"
+      id="post-autoconhecimento-decisoes-de-carreira"
+      hidden
+      aria-labelledby="title-autoconhecimento-decisoes-de-carreira"
+      data-title="Como o autoconhecimento pode ajudar nas decisões de carreira?"
+      data-description="Entenda como reconhecer seus interesses, talentos e motivações pode apoiar suas escolhas profissionais."
+    >
+      <nav class="post__breadcrumb" aria-label="Você está em">
+        <a href="#inicio">Início</a>
+        <span aria-hidden="true">/</span>
+        <a href="#blog">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Artigo</span>
+      </nav>
+
+      <header class="post__header">
+        <span class="eyebrow">Autoconhecimento e carreira</span>
+        <h1 id="title-autoconhecimento-decisoes-de-carreira" tabindex="-1">Como o autoconhecimento pode ajudar nas decisões de carreira?</h1>
+        <p class="post__description">Entenda como reconhecer seus interesses, talentos e motivações pode apoiar suas escolhas profissionais.</p>
+        <p class="post__meta">Blog de Elton Tarnhovi · Leitura de aproximadamente 3 minutos</p>
+      </header>
+
+      <div class="post__body">
+        <p>Escolher um caminho profissional nem sempre significa encontrar uma resposta definitiva. Às vezes, a decisão é mudar de área. Em outros momentos, é permanecer onde você está, assumir uma nova responsabilidade ou reorganizar a rotina. Em todos esses casos, compreender melhor o que faz sentido para você pode tornar a escolha mais consciente.</p>
+
+        <p>O autoconhecimento contribui para essa reflexão ao aproximar a carreira da vida real: seus interesses, suas experiências, suas prioridades e as condições que você tem hoje. Ele não elimina a dúvida, mas ajuda a formular perguntas mais úteis.</p>
+
+        <h2>Observe o que sua experiência já mostra</h2>
+
+        <p>Antes de procurar uma profissão ideal, vale olhar para situações concretas. Em quais atividades você se envolve com facilidade? Que desafios despertam curiosidade? O que costuma exigir um esforço que vai além do esperado? Essas pistas aparecem tanto nas experiências positivas quanto naquelas que trouxeram desconforto.</p>
+
+        <p>Uma tarefa que você realiza bem pode não ser uma tarefa que deseja repetir todos os dias. Da mesma forma, algo que hoje parece difícil pode representar uma habilidade que você tem vontade de desenvolver. Diferenciar competência, interesse e disposição para aprender evita conclusões apressadas.</p>
+
+        <h2>Reconheça suas prioridades neste momento</h2>
+
+        <p>O que importa na carreira pode mudar ao longo da vida. Aprendizado, autonomia, estabilidade, remuneração, convivência e tempo para outras atividades podem ter pesos diferentes em cada fase. Não é preciso escolher apenas um desses aspectos; o importante é entender quais são indispensáveis e onde existe espaço para negociação.</p>
+
+        <p>Também é útil separar expectativas próprias das expectativas de outras pessoas. Uma oportunidade pode parecer excelente aos olhos de quem está de fora e, ainda assim, não combinar com o que você precisa agora. Dar nome a essas diferenças ajuda a conversar e decidir com mais clareza.</p>
+
+        <h2>Transforme a reflexão em comparação</h2>
+
+        <p>Quando houver dois ou mais caminhos possíveis, compare cada um com os mesmos critérios. Considere o tipo de trabalho, o ambiente, os recursos necessários e os impactos na sua rotina. Inclua informações que ainda faltam: como é o dia a dia da função? Quais habilidades serão exigidas? O que precisa ser aprendido?</p>
+
+        <p>Uma conversa com alguém da área, um projeto pequeno ou uma experiência de curta duração pode trazer elementos que a reflexão sozinha não oferece. Decisões profissionais ganham consistência quando combinam percepção pessoal com observação do mundo do trabalho.</p>
+
+        <h2>Um exercício para começar</h2>
+
+        <p>Reserve alguns minutos e anote três situações profissionais em que você se sentiu envolvido e três em que se sentiu distante do que fazia. Ao lado de cada uma, registre a atividade, as pessoas envolvidas e o que tornou a experiência significativa ou difícil. Depois, procure padrões sem transformar uma situação isolada em regra.</p>
+
+        <p>Escolha uma descoberta e defina um próximo passo possível: pesquisar uma função, conversar sobre suas responsabilidades ou experimentar uma nova atividade. O objetivo não é resolver toda a carreira de uma vez. É construir uma escolha que faça sentido para você e que possa ser revista conforme novas experiências apareçam.</p>
+      </div>
+
+      <section class="post__cta" aria-labelledby="cta-autoconhecimento-decisoes-de-carreira">
+        <h2 id="cta-autoconhecimento-decisoes-de-carreira">O próximo passo é aplicar essa reflexão à sua realidade</h2>
+        <p>Conheça o trabalho de desenvolvimento individual e descubra como ampliar a compreensão sobre seus talentos, motivações e formas de agir.</p>
+        <a class="button" href="#individual">Conheça o desenvolvimento individual</a>
+      </section>
+
+      <aside class="post__related" aria-labelledby="related-autoconhecimento-decisoes-de-carreira">
+        <h2 id="related-autoconhecimento-decisoes-de-carreira">Continue a leitura</h2>
+        <div class="post__related-links">
+          <a href="#artigo/perfil-comportamental-jeito-de-trabalhar">O que o perfil comportamental revela sobre seu jeito de trabalhar?</a>
+          <a href="#artigo/avaliacao-comportamental-sem-rotulos">Perfil comportamental: como usar uma avaliação sem se limitar a rótulos</a>
+        </div>
+      </aside>
+
+      <a class="post__back" href="#blog">Voltar para todos os artigos</a>
+    </article>
+
+    <article
+      class="post"
+      id="post-perfil-comportamental-jeito-de-trabalhar"
+      hidden
+      aria-labelledby="title-perfil-comportamental-jeito-de-trabalhar"
+      data-title="O que o perfil comportamental revela sobre seu jeito de trabalhar?"
+      data-description="Uma introdução às preferências comportamentais e ao papel que elas podem ter na vida profissional."
+    >
+      <nav class="post__breadcrumb" aria-label="Você está em">
+        <a href="#inicio">Início</a>
+        <span aria-hidden="true">/</span>
+        <a href="#blog">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Artigo</span>
+      </nav>
+
+      <header class="post__header">
+        <span class="eyebrow">Comportamento no trabalho</span>
+        <h1 id="title-perfil-comportamental-jeito-de-trabalhar" tabindex="-1">O que o perfil comportamental revela sobre seu jeito de trabalhar?</h1>
+        <p class="post__description">Uma introdução às preferências comportamentais e ao papel que elas podem ter na vida profissional.</p>
+        <p class="post__meta">Blog de Elton Tarnhovi · Leitura de aproximadamente 3 minutos</p>
+      </header>
+
+      <div class="post__body">
+        <p>No trabalho, duas pessoas podem buscar o mesmo resultado e preferir caminhos muito diferentes. Uma gosta de começar rapidamente e ajustar durante a execução. Outra prefere reunir informações antes de agir. Uma pensa melhor conversando; outra precisa de tempo para organizar as ideias. Perceber essas diferenças abre espaço para uma colaboração mais consciente.</p>
+
+        <p>Um perfil comportamental pode oferecer uma linguagem para conversar sobre essas preferências. Seu valor está nas perguntas que ajuda a construir e na possibilidade de relacionar as informações com situações reais da rotina.</p>
+
+        <h2>Perceba como você costuma se comunicar</h2>
+
+        <p>Pense na maneira como você apresenta uma ideia, pede ajuda ou recebe uma orientação. Você prefere mensagens diretas e objetivas? Precisa entender o contexto antes de seguir? Costuma compartilhar uma opinião enquanto a organiza ou espera ter uma conclusão mais definida? Esses hábitos influenciam a forma como suas mensagens chegam às outras pessoas.</p>
+
+        <p>Conhecer suas preferências não significa exigir que todos se comuniquem da mesma maneira. Significa poder explicar o que ajuda você a compreender uma demanda e reconhecer quando vale adaptar sua abordagem. Uma conversa importante pode precisar de mais contexto, de uma síntese por escrito ou de um momento reservado para perguntas.</p>
+
+        <h2>Observe seu ritmo diante das decisões</h2>
+
+        <p>Algumas situações pedem agilidade; outras exigem uma análise cuidadosa. Observar seu comportamento ajuda a perceber em quais condições você costuma decidir com mais segurança e quais pontos precisam de atenção. Quem age rapidamente pode se beneficiar de uma revisão. Quem reúne muitos detalhes pode precisar combinar um prazo para concluir.</p>
+
+        <p>Isso não torna um jeito superior ao outro. A questão é ajustar a resposta ao desafio. Em vez de perguntar apenas “qual é o meu perfil?”, experimente perguntar “o que esta situação pede e como posso contribuir melhor?”. A mudança aproxima a reflexão de uma ação concreta.</p>
+
+        <h2>Faça acordos para trabalhar melhor em equipe</h2>
+
+        <p>Diferenças de comportamento ficam mais fáceis de administrar quando se transformam em acordos claros. Definir como as demandas serão apresentadas, quando uma decisão precisa acontecer e quais informações devem acompanhar uma entrega pode evitar interpretações desnecessárias sobre a intenção de cada pessoa.</p>
+
+        <p>Imagine uma reunião em que parte da equipe precisa pensar antes de opinar. Enviar uma pauta com antecedência pode ampliar a participação. Em outro contexto, registrar decisões e responsáveis ao final da conversa ajuda quem precisa de referências claras para seguir. São ajustes simples que podem ser avaliados pela própria equipe.</p>
+
+        <h2>Um exercício de observação da rotina</h2>
+
+        <p>Escolha uma situação recorrente, como uma reunião semanal ou uma entrega em conjunto. Durante alguns dias, registre o que facilitou seu trabalho, o que gerou dificuldade e como você respondeu. Inclua o contexto: prazo, volume de tarefas, clareza das orientações e pessoas envolvidas. Assim, a reflexão considera mais do que uma preferência pessoal.</p>
+
+        <p>Depois, escolha um ajuste e converse sobre ele com quem participa da atividade. Pode ser antecipar uma informação, esclarecer o resultado esperado ou combinar um ponto de acompanhamento. Avalie se a mudança ajudou e revise o acordo quando necessário. O perfil é um ponto de partida; o desenvolvimento acontece na forma como você observa, conversa e experimenta novas possibilidades.</p>
+      </div>
+
+      <section class="post__cta" aria-labelledby="cta-perfil-comportamental-jeito-de-trabalhar">
+        <h2 id="cta-perfil-comportamental-jeito-de-trabalhar">O próximo passo é aplicar essa reflexão à sua realidade</h2>
+        <p>Conheça o trabalho de desenvolvimento individual e descubra como ampliar a compreensão sobre seus talentos, motivações e formas de agir.</p>
+        <a class="button" href="#individual">Conheça o desenvolvimento individual</a>
+      </section>
+
+      <aside class="post__related" aria-labelledby="related-perfil-comportamental-jeito-de-trabalhar">
+        <h2 id="related-perfil-comportamental-jeito-de-trabalhar">Continue a leitura</h2>
+        <div class="post__related-links">
+          <a href="#artigo/autoconhecimento-decisoes-de-carreira">Como o autoconhecimento pode ajudar nas decisões de carreira?</a>
+          <a href="#artigo/avaliacao-comportamental-sem-rotulos">Perfil comportamental: como usar uma avaliação sem se limitar a rótulos</a>
+        </div>
+      </aside>
+
+      <a class="post__back" href="#blog">Voltar para todos os artigos</a>
+    </article>
+
+    <article
+      class="post"
+      id="post-avaliacao-comportamental-sem-rotulos"
+      hidden
+      aria-labelledby="title-avaliacao-comportamental-sem-rotulos"
+      data-title="Perfil comportamental: como usar uma avaliação sem se limitar a rótulos"
+      data-description="Veja como interpretar informações sobre comportamento considerando o contexto e a individualidade de cada pessoa."
+    >
+      <nav class="post__breadcrumb" aria-label="Você está em">
+        <a href="#inicio">Início</a>
+        <span aria-hidden="true">/</span>
+        <a href="#blog">Blog</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Artigo</span>
+      </nav>
+
+      <header class="post__header">
+        <span class="eyebrow">Desenvolvimento e avaliação</span>
+        <h1 id="title-avaliacao-comportamental-sem-rotulos" tabindex="-1">Perfil comportamental: como usar uma avaliação sem se limitar a rótulos</h1>
+        <p class="post__description">Veja como interpretar informações sobre comportamento considerando o contexto e a individualidade de cada pessoa.</p>
+        <p class="post__meta">Blog de Elton Tarnhovi · Leitura de aproximadamente 3 minutos</p>
+      </header>
+
+      <div class="post__body">
+        <p>Receber o resultado de uma avaliação comportamental pode despertar identificação, surpresa ou até desconforto. Às vezes, uma descrição parece organizar algo que você já percebia. Em outros casos, ela não combina com a maneira como você se vê. Nos dois cenários, vale tratar o resultado como um convite à reflexão.</p>
+
+        <p>Uma avaliação não resume sua história, suas capacidades ou suas possibilidades de mudança. Para que ela contribua com o desenvolvimento, é importante relacionar as informações ao seu contexto e evitar que uma descrição se transforme em uma definição permanente.</p>
+
+        <h2>Leia tendências como perguntas</h2>
+
+        <p>Ao encontrar uma característica no relatório, procure exemplos concretos. Em quais situações ela aparece? Em quais não aparece? Como você age quando tem tempo para se preparar e como reage quando precisa lidar com um imprevisto? Essas perguntas ajudam a distinguir uma tendência recorrente de uma resposta a uma circunstância específica.</p>
+
+        <p>Também é possível discordar de uma descrição. Em vez de aceitá-la automaticamente ou descartá-la por completo, registre o que chamou sua atenção e leve essa dúvida para a conversa sobre o resultado. Uma interpretação cuidadosa abre espaço para a experiência da pessoa avaliada.</p>
+
+        <h2>Considere o ambiente e a fase da vida</h2>
+
+        <p>Comportamento acontece em contexto. Uma função nova, uma equipe em mudança, um prazo apertado ou responsabilidades fora do trabalho podem influenciar a forma como você responde às situações. O mesmo vale para os recursos disponíveis: clareza sobre o que se espera, autonomia e apoio fazem parte da experiência.</p>
+
+        <p>Por isso, vale perguntar a que momento o resultado se refere e quais situações estavam presentes quando você respondeu à avaliação. Essa leitura evita atribuir tudo a uma característica individual e ajuda a perceber o que pode ser ajustado tanto na sua atuação quanto no ambiente.</p>
+
+        <h2>Troque os rótulos por possibilidades de ação</h2>
+
+        <p>Frases como “sou assim” ou “essa pessoa nunca vai mudar” encerram uma conversa antes que ela produza algo útil. Uma formulação mais prática descreve uma situação e uma resposta: “quando recebo uma demanda sem contexto, costumo adiar o início”. A partir daí, surge uma possibilidade: pedir informações essenciais e combinar o primeiro passo.</p>
+
+        <p>O mesmo cuidado vale para lideranças. Usar uma descrição isolada para concluir o que alguém pode aprender ou assumir reduz a pessoa a uma parte das informações disponíveis. Conversar sobre experiências, interesses e objetivos permite construir um desenvolvimento mais próximo da realidade de cada profissional.</p>
+
+        <h2>Um exercício para transformar o resultado em desenvolvimento</h2>
+
+        <p>Escolha um ponto da avaliação que tenha chamado sua atenção e escreva um exemplo recente relacionado a ele. Descreva o que aconteceu, como você respondeu e qual foi o efeito dessa resposta. Em seguida, anote uma alternativa que gostaria de experimentar em uma situação semelhante.</p>
+
+        <p>Defina uma ação pequena e um momento para retomá-la: preparar perguntas antes de uma reunião, pedir retorno sobre uma entrega ou testar uma forma diferente de apresentar uma ideia. Ao revisar a experiência, observe o que funcionou e o que precisa mudar. O resultado da avaliação ganha utilidade quando amplia suas opções e alimenta conversas, em vez de limitar aquilo que você acredita ser capaz de fazer.</p>
+      </div>
+
+      <section class="post__cta" aria-labelledby="cta-avaliacao-comportamental-sem-rotulos">
+        <h2 id="cta-avaliacao-comportamental-sem-rotulos">O próximo passo é aplicar essa reflexão à sua realidade</h2>
+        <p>Conheça o trabalho de desenvolvimento individual e descubra como ampliar a compreensão sobre seus talentos, motivações e formas de agir.</p>
+        <a class="button" href="#individual">Conheça o desenvolvimento individual</a>
+      </section>
+
+      <aside class="post__related" aria-labelledby="related-avaliacao-comportamental-sem-rotulos">
+        <h2 id="related-avaliacao-comportamental-sem-rotulos">Continue a leitura</h2>
+        <div class="post__related-links">
+          <a href="#artigo/autoconhecimento-decisoes-de-carreira">Como o autoconhecimento pode ajudar nas decisões de carreira?</a>
+          <a href="#artigo/perfil-comportamental-jeito-de-trabalhar">O que o perfil comportamental revela sobre seu jeito de trabalhar?</a>
+        </div>
+      </aside>
+
+      <a class="post__back" href="#blog">Voltar para todos os artigos</a>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner section-shell">
+      <p class="footer__brand">
+        <strong>Elton Tarnhovi</strong>
+        Desenvolvimento pessoal e profissional<br />
+        Master Trainer Innermetrix
+      </p>
+
+      <nav aria-label="Navegação do rodapé">
+        <ul class="footer__links">
+          <li><a href="#inicio">Início</a></li>
+          <li><a href="#individual">Desenvolvimento individual</a></li>
+          <li><a href="#empresas">Empresas e equipes</a></li>
+          <li><a href="#blog">Conteúdos</a></li>
+          <li><a href="#sobre">Sobre Elton</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      const page = document.documentElement;
+      const splash = document.querySelector(".splash-screen");
+      const splashLogo = document.querySelector(".splash-screen__logo");
+      const siteLogo = document.querySelector(".site-logo");
+      const siteLogoImage = siteLogo?.querySelector("img");
+      const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+      if (
+        !page.classList.contains("has-splash") ||
+        !splash ||
+        !splashLogo ||
+        !siteLogo ||
+        !siteLogoImage
+      ) {
+        return;
+      }
+
+      let finished = false;
+      let fallbackTimer = null;
+
+      const finishSplash = () => {
+        if (finished) return;
+
+        finished = true;
+        window.clearTimeout(fallbackTimer);
+        splash.remove();
+        page.classList.remove("has-splash");
+        siteLogo.classList.add("is-entering");
+      };
+
+      if (reduceMotion) {
+        finishSplash();
+        return;
+      }
+
+      const decodeImage = (image) => {
+        if (typeof image.decode !== "function") return Promise.resolve();
+        return image.decode().catch(() => {});
+      };
+
+      const animateSplash = async () => {
+        if (finished) return;
+
+        try {
+          const scaleAnimation = splashLogo.animate(
+            [
+              {
+                opacity: 0,
+                transform: "translate(-50%, -50%) scale(0.68)",
+                offset: 0
+              },
+              {
+                opacity: 1,
+                transform: "translate(-50%, -50%) scale(1.08)",
+                offset: .72,
+                easing: "cubic-bezier(0.22, 0.8, 0.25, 1)"
+              },
+              {
+                opacity: 1,
+                transform: "translate(-50%, -50%) scale(1)",
+                offset: 1
+              }
+            ],
+            { duration: 1250, fill: "forwards" }
+          );
+
+          await scaleAnimation.finished;
           if (finished) return;
-          finished = true;
-          window.clearTimeout(fallbackTimer);
-          splash.remove();
-          page.classList.remove("has-splash");
-          siteLogo.classList.add("is-entering");
-        };
 
-        if (reduceMotion) {
+          const colorAnimation = splash.animate(
+            [
+              { backgroundColor: "#071632", offset: 0 },
+              {
+                backgroundColor: "#f4470b",
+                offset: .34,
+                easing: "ease-in-out"
+              },
+              {
+                backgroundColor: "#10234a",
+                offset: .68,
+                easing: "ease-in-out"
+              },
+              { backgroundColor: "#071632", offset: 1 }
+            ],
+            { duration: 1500, fill: "forwards" }
+          );
+
+          await colorAnimation.finished;
+          if (finished) return;
+
+          const curtainAnimation = splash.animate(
+            [
+              { transform: "translateY(0%)" },
+              { transform: "translateY(-100%)" }
+            ],
+            {
+              duration: 950,
+              easing: "cubic-bezier(0.76, 0, 0.24, 1)",
+              fill: "forwards"
+            }
+          );
+
+          await curtainAnimation.finished;
           finishSplash();
-          return;
+        } catch (error) {
+          finishSplash();
         }
+      };
 
-        const decodeImage = (image) => {
-          if (typeof image.decode !== "function") return Promise.resolve();
-          return image.decode().catch(() => {});
-        };
+      fallbackTimer = window.setTimeout(finishSplash, 5000);
 
-        const animateSplash = async () => {
-          if (finished) return;
+      Promise.all([
+        decodeImage(splashLogo),
+        decodeImage(siteLogoImage)
+      ])
+        .then(animateSplash)
+        .catch(finishSplash);
+    })();
+  </script>
 
-          try {
-            const scaleAnimation = splashLogo.animate(
-              [
-                { opacity: 0, transform: "translate(-50%, -50%) scale(0.68)", offset: 0 },
-                {
-                  opacity: 1,
-                  transform: "translate(-50%, -50%) scale(1.08)",
-                  offset: 0.72,
-                  easing: "cubic-bezier(0.22, 0.8, 0.25, 1)",
-                },
-                { opacity: 1, transform: "translate(-50%, -50%) scale(1)", offset: 1 },
-              ],
-              { duration: 1250, fill: "forwards" }
-            );
-            await scaleAnimation.finished;
-            if (finished) return;
+  <script>
+    (() => {
+      const home = document.getElementById("inicio");
+      const articleView = document.getElementById("article-view");
+      const posts = Array.from(articleView.querySelectorAll(".post"));
+      const description = document.querySelector('meta[name="description"]');
+      const homeTitle = document.title;
+      const homeDescription = description.content;
 
-            const colorAnimation = splash.animate(
-              [
-                { backgroundColor: "#071632", offset: 0 },
-                { backgroundColor: "#f4470b", offset: 0.34, easing: "ease-in-out" },
-                { backgroundColor: "#10234a", offset: 0.68, easing: "ease-in-out" },
-                { backgroundColor: "#071632", offset: 1 },
-              ],
-              { duration: 1500, fill: "forwards" }
-            );
-            await colorAnimation.finished;
-            if (finished) return;
+      let routeFrame;
 
-            const curtainAnimation = splash.animate(
-              [
-                { transform: "translateY(0%)" },
-                { transform: "translateY(-100%)" },
-              ],
-              { duration: 950, easing: "cubic-bezier(0.76, 0, 0.24, 1)", fill: "forwards" }
-            );
-            await curtainAnimation.finished;
-            finishSplash();
-          } catch (error) {
-            finishSplash();
+      function showRoute() {
+        window.cancelAnimationFrame(routeFrame);
+
+        const hash = location.hash;
+        const slug = hash.startsWith("#artigo/") ? hash.slice(8) : "";
+        const selected = posts.find(post => post.id === "post-" + slug);
+
+        home.hidden = Boolean(selected);
+        articleView.hidden = !selected;
+
+        posts.forEach(post => {
+          post.hidden = post !== selected;
+        });
+
+        document.title = selected
+          ? selected.dataset.title + " | Elton Tarnhovi"
+          : homeTitle;
+
+        description.content = selected
+          ? selected.dataset.description
+          : homeDescription;
+
+        routeFrame = window.requestAnimationFrame(() => {
+          if (selected) {
+            window.scrollTo({
+              top: 0,
+              left: 0,
+              behavior: "instant"
+            });
+
+            selected.querySelector("h1").focus({
+              preventScroll: true
+            });
+          } else if (hash) {
+            const target =
+              document.getElementById(hash.slice(1)) ||
+              document.getElementById("blog");
+
+            target?.scrollIntoView({
+              block: "start",
+              behavior: "instant"
+            });
           }
-        };
+        });
+      }
 
-        fallbackTimer = window.setTimeout(finishSplash, 5000);
-        Promise.all([decodeImage(splashLogo), decodeImage(siteLogoImage)])
-          .then(animateSplash)
-          .catch(finishSplash);
-      })();
-    </script>
-
-  </body>
+      window.addEventListener("hashchange", showRoute);
+      showRoute();
+    })();
+  </script>
+</body>
 </html>
